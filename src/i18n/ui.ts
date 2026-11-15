@@ -146,23 +146,14 @@ const enPortalUi = {
     'Won <span class="text-amber-400 font-semibold">1st Place</span> at the <span class="text-white font-medium">Google Gemini 3 Seoul Hackathon 2026</span> among 111 finalist teams and over 1,500 applicants.',
   newsP2Html:
     'Built <span class="text-white font-semibold">GeminiSpace</span>, an indoor spatial navigation web app that converts single-view and 360-degree room photos into <span class="text-amber-400 font-medium">queryable 2D and 3D semantic maps</span>.',
-  newsTryAppCta: 'Try GeminiSpace Free (Live Web App)',
-  newsTryAppSub:
-    'geminispace.mincasurong.com • Convert single-view and 360° room photos into queryable 2D and 3D semantic maps',
-  newsTryAppBadge: 'Free Live App',
+  newsTryAppCta: 'GeminiSpace',
+  newsTryAppSub: 'geminispace.mincasurong.com · 2D/3D Indoor Spatial Map',
   roboticsTitle: 'Gemini × Robotic Arm Series (Isaac Sim & ROS 2)',
   roboticsSub:
     'Multi-robot Vision-Language-Action (VLA) manipulation, React Flow execution graphs, and hardware-in-the-loop benchmarks in NVIDIA Isaac Sim 6.0 and ROS 2 Jazzy.',
-  roboticsBlogSub: 'Featured Benchmark Report',
-  fastSimHeader: 'Interactive 3D Fast-Sim Web App (Live in Browser)',
-  fastSimLaunch: 'Launch tamp.mincasurong.com ↗',
-  fastSimTitle: 'Reconfigurable Franka FR3 Workcell & Multi-Cell Factory 3D Fast-Sim',
-  fastSimDesc:
-    'Browser-native 60 FPS WebGL simulator running a Lazy-DaSH RCPSP scheduler, real-time execution hypergraph, 7-DoF Damped Least-Squares (DLS) IK (<25 ms), and AMR material transfer across 8-slot Franka FR3 workcells and 6-cell (18 FR3 + 4 AMR, 720.0/h) smart factories.',
-  fastSimCta: 'Launch Interactive 3D Fast-Sim (tamp.mincasurong.com) ↗',
   demoVideosSub: 'Demo Videos',
   recentBlogHeader: 'Latest Technical Research Report',
-  viewAllBlogs: 'View All 6 Research Reports (/blog) ↗',
+  viewAllBlogs: 'All 6 Reports',
   latestBlogTitle:
     'Building a Browser-Native 3D Multi-Robot & Smart Factory Lite-Sim (tamp.mincasurong.com)',
   latestBlogDesc:
@@ -189,22 +180,18 @@ const enPortalUi = {
   appsDeployedSub: 'Deployed Applications',
   cloudRunBadge: 'Google Cloud Run • Gemini & Antigravity',
   freeBadge: '100% Free',
-  tryFreeCta: 'Open Live App',
   bearTitle: 'UrKuma: Korean-Japanese Kanji & Vocabulary Quiz',
   bearBadge: 'Google Play • Spaced-Repetition Android App',
   bearDesc:
     'Spaced-repetition Korean-Japanese Kanji and vocabulary quiz app published on Google Play for structured character retention and reading drills.',
-  downloadBear: 'Download Free on Google Play',
   opicTitle: 'OPIc AI Master Coach',
   opicBadge: 'Gemini Voice Sparring • OPIc AL Prep',
   opicDesc:
     'Real-time Gemini voice-sparring coach targeting OPIc Advanced Low (AL), with adaptive role-play prompts and rubric-aligned speaking feedback.',
-  launchOpic: 'Launch OPIc Coach',
   jpltTitle: 'JLPT N4 Mock Exam & Drill Master',
   jpltBadge: 'Adaptive Assessment • Gemini Tutor',
   jpltDesc:
     'Adaptive JLPT N4 mock exam and grammar/vocabulary drill tutor powered by Gemini that tracks error patterns and generates targeted practice sets.',
-  launchJplt: 'Launch JLPT Drill',
   pubsSectionTitle: 'Publications',
   pubsViewAll: 'View Google Scholar',
   pubsArchiveTitle: 'Research Archive',
@@ -257,23 +244,14 @@ const koPortalUi = {
     '1,500명 이상의 지원자와 111개 본선 진출 팀 가운데 <span class="text-white font-medium">Google Gemini 3 서울 해커톤 2026</span>에서 <span class="text-amber-400 font-semibold">1위</span>를 수상했습니다.',
   newsP2Html:
     '단일 시점 및 360도 실내 사진을 <span class="text-amber-400 font-medium">질의 가능한 2D·3D 시맨틱 맵</span>으로 변환하는 실내 공간 내비게이션 웹 앱 <span class="text-white font-semibold">GeminiSpace</span>를 구축했습니다.',
-  newsTryAppCta: 'GeminiSpace 무료 실행 (Live Web App)',
-  newsTryAppSub:
-    'geminispace.mincasurong.com • 단일 시점 및 360° 실내 사진을 질의 가능한 2D·3D 시맨틱 맵으로 변환',
-  newsTryAppBadge: '무료 웹 앱',
+  newsTryAppCta: 'GeminiSpace',
+  newsTryAppSub: 'geminispace.mincasurong.com · 2D/3D 실내 공간 맵',
   roboticsTitle: 'Gemini × 로봇 팔 시리즈 (Isaac Sim & ROS 2)',
   roboticsSub:
     'NVIDIA Isaac Sim 6.0 및 ROS 2 Jazzy 환경에서의 다중 로봇 VLA 조작, React Flow 실행 그래프 및 하드웨어-인-더-루프 벤치마크.',
-  roboticsBlogSub: '벤치마크 리포트',
-  fastSimHeader: '인터랙티브 3D Fast-Sim 웹 시뮬레이터 (브라우저 즉시 실행)',
-  fastSimLaunch: 'tamp.mincasurong.com 열기 ↗',
-  fastSimTitle: '재구성형 Franka FR3 워크셀 & 멀티셀 팩토리 3D Fast-Sim',
-  fastSimDesc:
-    'Lazy-DaSH RCPSP 스케줄러, 실시간 실행 하이퍼그래프, 7자유도 감쇠 최소제곱(DLS) 역기구학(<25 ms), AMR 자재 이송을 구현한 8슬롯 Franka FR3 워크셀 및 6셀(18 FR3 + 4 AMR, 720.0/h) 스마트 팩토리 60 FPS WebGL 시뮬레이터.',
-  fastSimCta: '인터랙티브 3D Fast-Sim 실행 (tamp.mincasurong.com) ↗',
   demoVideosSub: '기술 데모 영상',
   recentBlogHeader: '최신 기술 리서치 리포트',
-  viewAllBlogs: '전체 리포트 6편 보기 (/blog) ↗',
+  viewAllBlogs: '전체 리포트 (6)',
   latestBlogTitle:
     '브라우저 네이티브 3D 다중 로봇 & 스마트 팩토리 Lite-Sim (tamp.mincasurong.com)',
   latestBlogDesc:
@@ -300,22 +278,18 @@ const koPortalUi = {
   appsDeployedSub: '배포된 라이브 애플리케이션',
   cloudRunBadge: 'Google Cloud Run • Gemini & Antigravity',
   freeBadge: '100% 무료',
-  tryFreeCta: '앱 실행하기',
   bearTitle: 'UrKuma (너의쿠마): 한·일 한자 및 어휘 학습 퀴즈',
   bearBadge: 'Google Play • 간격 반복 안드로이드 앱',
   bearDesc:
     '간격 반복(Spaced Repetition) 학습 주기를 기반으로 한·일 한자 독음과 어휘 정착을 돕는 Google Play 배포 안드로이드 퀴즈 앱.',
-  downloadBear: 'Google Play 무료 다운로드',
   opicTitle: 'OPIc AI Master Coach',
   opicBadge: '실시간 음성 모의 대련 • OPIc AL 대비',
   opicDesc:
     'OPIc Advanced Low(AL) 등급 기준에 맞춰 돌발 롤플레이 후속 질문을 생성하고 발화 구조를 첨삭하는 실시간 Gemini 음성 연습 코치.',
-  launchOpic: 'OPIc 코치 실행',
   jpltTitle: 'JLPT N4 모의고사 & 적응형 드릴 튜터',
   jpltBadge: '적응형 문항 생성 • Gemini 튜터',
   jpltDesc:
     '오답 이력에서 취약 문법·어휘 유형을 분석하여 맞춤형 반복 문항과 해설을 생성하는 Gemini 기반 적응형 JLPT N4 모의고사 튜터.',
-  launchJplt: 'JLPT 드릴 실행',
   pubsSectionTitle: '학술 논문',
   pubsViewAll: 'Google Scholar 전체 보기',
   pubsArchiveTitle: '연구 아카이브',
@@ -365,23 +339,14 @@ const jaPortalUi = {
     '応募総数1,500名超・ファイナリスト111チームの中から、<span class="text-white font-medium">Google Gemini 3 ソウルハッカソン 2026</span>にて<span class="text-amber-400 font-semibold">第1位</span>を受賞しました。',
   newsP2Html:
     '単一視点および360度の室内写真を<span class="text-amber-400 font-medium">自然言語で検索可能な2D・3Dセマンティックマップ</span>へ変換する屋内空間ナビゲーションWebアプリ <span class="text-white font-semibold">GeminiSpace</span> を構築しました。',
-  newsTryAppCta: 'GeminiSpace を無料で開く (Live Web App)',
-  newsTryAppSub:
-    'geminispace.mincasurong.com • 単一視点・360°室内写真から検索可能な2D・3D空間マップを生成',
-  newsTryAppBadge: '無料Webアプリ',
+  newsTryAppCta: 'GeminiSpace',
+  newsTryAppSub: 'geminispace.mincasurong.com · 2D/3D 屋内空間マップ',
   roboticsTitle: 'Gemini × ロボットアームシリーズ (Isaac Sim & ROS 2)',
   roboticsSub:
     'NVIDIA Isaac Sim 6.0およびROS 2 JazzyにおけるマルチロボットVLAマニピュレーション、React Flow実行グラフ、ハードウェア・イン・ザ・ループ検証。',
-  roboticsBlogSub: 'ベンチマークレポート',
-  fastSimHeader: 'インタラクティブ 3D Fast-Sim Webアプリ (ブラウザ即時実行)',
-  fastSimLaunch: 'tamp.mincasurong.com を開く ↗',
-  fastSimTitle: '再構成可能 Franka FR3 ワークセル & マルチセル工場 3D Fast-Sim',
-  fastSimDesc:
-    'Lazy-DaSH RCPSPスケジューラ、リアルタイム実行ハイパーグラフ、7自由度減衰最小二乗法(DLS)逆運動学(<25 ms)、AMR搬送を備えた8スロットFranka FR3ワークセルおよび6セル(18 FR3 + 4 AMR、720.0/h)工場の60 FPS WebGLシミュレータ。',
-  fastSimCta: '3D Fast-Sim を起動 (tamp.mincasurong.com) ↗',
   demoVideosSub: '技術デモ動画',
   recentBlogHeader: '最新技術リサーチレポート',
-  viewAllBlogs: '全6本のレポートを見る (/blog) ↗',
+  viewAllBlogs: '全6レポート',
   latestBlogTitle:
     'ブラウザネイティブ 3D マルチロボット＆スマート工場 Lite-Sim (tamp.mincasurong.com)',
   latestBlogDesc:
@@ -408,22 +373,18 @@ const jaPortalUi = {
   appsDeployedSub: '公開ライブアプリケーション',
   cloudRunBadge: 'Google Cloud Run • Gemini & Antigravity',
   freeBadge: '100% 無料',
-  tryFreeCta: 'アプリを開く',
   bearTitle: 'UrKuma: 日韓漢字・語彙反復クイズ',
   bearBadge: 'Google Play • 間隔反復 Androidアプリ',
   bearDesc:
     '間隔反復（Spaced Repetition）スケジューリングに基づき、日韓の漢字読みと語彙定着を反復演習するGoogle Play公開中Androidアプリ。',
-  downloadBear: 'Google Play で無料ダウンロード',
   opicTitle: 'OPIc AI Master Coach',
   opicBadge: 'Gemini 音声対話演習 • OPIc AL対策',
   opicDesc:
     'OPIc Advanced Low（AL）評価基準に沿ったロールプレイ追質問と発話構成フィードバックを提供するリアルタイムGemini音声演習コーチ。',
-  launchOpic: 'OPIc コーチを起動',
   jpltTitle: 'JLPT N4 模擬試験 & 適応型ドリルチューター',
   jpltBadge: '適応型出題 • Gemini チューター',
   jpltDesc:
     '誤答履歴から弱点文法・語彙パターンを解析し、重点演習問題と解説を自動生成するGemini搭載の適応型JLPT N4模擬試験チューター。',
-  launchJplt: 'JLPT ドリルを起動',
   pubsSectionTitle: '学術論文',
   pubsViewAll: 'Google Scholar で一覧を見る',
   pubsArchiveTitle: '研究アーカイブ',
@@ -473,23 +434,14 @@ const zhPortalUi = {
     '在超过 1,500 名申请者与 111 支决赛团队中获评 <span class="text-white font-medium">Google Gemini 3 首尔黑客松 2026</span> <span class="text-amber-400 font-semibold">第一名</span>。',
   newsP2Html:
     '构建室内空间导航 Web 应用 <span class="text-white font-semibold">GeminiSpace</span>，将单视角及 360 度房间图像转换为<span class="text-amber-400 font-medium">可自然语言查询的 2D 与 3D 语义地图</span>。',
-  newsTryAppCta: '免费运行 GeminiSpace (Live Web App)',
-  newsTryAppSub:
-    'geminispace.mincasurong.com • 将单视角与 360° 室内图像转换为可查询的 2D 与 3D 语义地图',
-  newsTryAppBadge: '免费在线应用',
+  newsTryAppCta: 'GeminiSpace',
+  newsTryAppSub: 'geminispace.mincasurong.com · 2D/3D 室内空间地图',
   roboticsTitle: 'Gemini × 机械臂系列 (Isaac Sim & ROS 2)',
   roboticsSub:
     '基于 NVIDIA Isaac Sim 6.0 与 ROS 2 Jazzy 的多机械臂 VLA 协同操控、React Flow 执行图与硬件在环基准测试。',
-  roboticsBlogSub: '基准测试报告',
-  fastSimHeader: '交互式 3D Fast-Sim 网页仿真器 (浏览器即开即用)',
-  fastSimLaunch: '打开 tamp.mincasurong.com ↗',
-  fastSimTitle: '可重构 Franka FR3 工作站与多单元工厂 3D Fast-Sim',
-  fastSimDesc:
-    '基于 60 FPS WebGL 的浏览器原生仿真器，集成 Lazy-DaSH RCPSP 调度器、实时执行超图、7 自由度阻尼最小二乘 (DLS) 逆运动学 (<25 ms) 与 AMR 物料转运，支持 8 槽位 Franka FR3 工作站与 6 单元 (18 FR3 + 4 AMR, 720.0/h) 智能工厂。',
-  fastSimCta: '启动交互式 3D Fast-Sim (tamp.mincasurong.com) ↗',
   demoVideosSub: '系统演示视频',
   recentBlogHeader: '最新技术研究报告',
-  viewAllBlogs: '查看全部 6 篇技术报告 (/blog) ↗',
+  viewAllBlogs: '全部 6 篇报告',
   latestBlogTitle: '构建浏览器原生 3D 多机器人与智能工厂 Lite-Sim (tamp.mincasurong.com)',
   latestBlogDesc:
     '详解 134 KB 二进制 STL 网格包、<25 ms 的 7-DoF DLS 逆运动学、128 Hz 扫掠胶囊碰撞门控与 720.0/h 吞吐量的 6 单元 (18 FR3 + 4 AMR) 智能工厂实现 (tamp.mincasurong.com)。',
@@ -515,22 +467,18 @@ const zhPortalUi = {
   appsDeployedSub: '已部署在线应用',
   cloudRunBadge: 'Google Cloud Run • Gemini & Antigravity',
   freeBadge: '100% 免费',
-  tryFreeCta: '打开在线应用',
   bearTitle: 'UrKuma: 韩日汉字与词汇记忆测验',
   bearBadge: 'Google Play • 间隔重复安卓应用',
   bearDesc:
     '已上架 Google Play 的韩日汉字与词汇测验安卓应用，采用间隔重复调度机制强化字符认读与长期记忆。',
-  downloadBear: '在 Google Play 免费下载',
   opicTitle: 'OPIc AI 口语实战教练',
   opicBadge: 'Gemini 实时语音对练 • OPIc AL 备考',
   opicDesc:
     '面向 OPIc Advanced Low（AL）评判标准的 Gemini 实时语音对练系统，支持自适应情景追问与口语结构评估。',
-  launchOpic: '启动 OPIc 教练',
   jpltTitle: 'JLPT N4 模拟考试与自适应专项训练',
   jpltBadge: '自适应评测 • Gemini 辅导引擎',
   jpltDesc:
     '基于 Gemini 的自适应 JLPT N4 模拟考与语法词汇训练工具，自动统计错题分布并针对薄弱考点生成专项练习。',
-  launchJplt: '启动 JLPT 训练',
   pubsSectionTitle: '学术论文',
   pubsViewAll: '查看 Google Scholar',
   pubsArchiveTitle: '研究档案',
@@ -580,23 +528,14 @@ const esPortalUi = {
     'Ganamos el <span class="text-amber-400 font-semibold">1.er Lugar</span> en el <span class="text-white font-medium">Google Gemini 3 Seoul Hackathon 2026</span> entre 111 equipos finalistas y más de 1,500 postulantes.',
   newsP2Html:
     'Construimos <span class="text-white font-semibold">GeminiSpace</span>, una aplicación web de navegación espacial en interiores que convierte fotos de vista única y de 360 grados en <span class="text-amber-400 font-medium">mapas semánticos 2D y 3D consultables</span>.',
-  newsTryAppCta: 'Probar GeminiSpace Gratis (Live Web App)',
-  newsTryAppSub:
-    'geminispace.mincasurong.com • Convierte fotos interiores y de 360° en mapas semánticos 2D y 3D consultables',
-  newsTryAppBadge: 'App Web Gratuita',
+  newsTryAppCta: 'GeminiSpace',
+  newsTryAppSub: 'geminispace.mincasurong.com · Mapa Espacial 2D/3D',
   roboticsTitle: 'Serie Brazo Robótico × Gemini (Isaac Sim y ROS 2)',
   roboticsSub:
     'Manipulación multirrobot VLA, grafos de ejecución en React Flow y benchmarks con hardware en el lazo en NVIDIA Isaac Sim 6.0 y ROS 2 Jazzy.',
-  roboticsBlogSub: 'Informe de Benchmark',
-  fastSimHeader: 'Simulador Web 3D Fast-Sim Interactivo (En el Navegador)',
-  fastSimLaunch: 'Abrir tamp.mincasurong.com ↗',
-  fastSimTitle: 'Fast-Sim 3D de Celda Franka FR3 Reconfigurable y Fábrica Multicelular',
-  fastSimDesc:
-    'Simulador WebGL a 60 FPS en el navegador con planificador RCPSP Lazy-DaSH, hipergrafo de ejecución en tiempo real, cinemática inversa DLS de 7 GDL (<25 ms) y transporte AMR en celdas Franka FR3 de 8 ranuras y fábricas de 6 celdas (18 FR3 + 4 AMR, 720.0/h).',
-  fastSimCta: 'Iniciar 3D Fast-Sim Interactivo (tamp.mincasurong.com) ↗',
   demoVideosSub: 'Videos de Demostración',
   recentBlogHeader: 'Informe Técnico Más Reciente',
-  viewAllBlogs: 'Ver los 6 Informes Técnicos (/blog) ↗',
+  viewAllBlogs: '6 Informes',
   latestBlogTitle:
     'Construyendo un Lite-Sim 3D Multirrobot y de Fábrica Inteligente (tamp.mincasurong.com)',
   latestBlogDesc:
@@ -623,22 +562,18 @@ const esPortalUi = {
   appsDeployedSub: 'Aplicaciones en Producción',
   cloudRunBadge: 'Google Cloud Run • Gemini & Antigravity',
   freeBadge: '100% Gratis',
-  tryFreeCta: 'Abrir Aplicación',
   bearTitle: 'UrKuma: Cuestionario Coreano-Japonés de Kanji y Vocabulario',
   bearBadge: 'Google Play • App Android de Repetición Espaciada',
   bearDesc:
     'Aplicación Android en Google Play basada en repetición espaciada para el estudio sistemático y retención de kanji y vocabulario coreano-japonés.',
-  downloadBear: 'Descargar Gratis en Google Play',
   opicTitle: 'OPIc AI Master Coach',
   opicBadge: 'Práctica Oral con Gemini • Nivel OPIc AL',
   opicDesc:
     'Entrenador web de conversación en tiempo real con Gemini orientado al nivel OPIc Advanced Low (AL), con preguntas adaptativas de rol y evaluación estructurada.',
-  launchOpic: 'Abrir Entrenador OPIc',
   jpltTitle: 'Simulador de Examen y Tutor de Práctica JLPT N4',
   jpltBadge: 'Evaluación Adaptativa • Tutor Gemini',
   jpltDesc:
     'Simulador adaptativo de examen JLPT N4 y tutor de gramática y vocabulario con Gemini que analiza patrones de error y genera ejercicios específicos.',
-  launchJplt: 'Abrir Simulador JLPT',
   pubsSectionTitle: 'Publicaciones',
   pubsViewAll: 'Ver Google Scholar',
   pubsArchiveTitle: 'Archivo de Investigación',

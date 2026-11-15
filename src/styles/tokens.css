@@ -337,11 +337,21 @@ a {
   white-space: nowrap;
 }
 
+.section-action-link svg {
+  color: var(--m9g-accent);
+  flex-shrink: 0;
+  transition: color 0.18s ease, transform 0.18s ease;
+}
+
 .section-action-link:hover {
   background: var(--m9g-bg-accent-soft);
   border-color: var(--m9g-accent);
   color: var(--m9g-accent);
   transform: translateY(-1px);
+}
+
+.section-action-link:hover svg {
+  color: currentColor;
 }
 
 .gblog-pane {
@@ -466,7 +476,7 @@ a {
   background: var(--m9g-accent);
   color: var(--m9g-accent-contrast);
   border-color: var(--m9g-accent);
-  transform: translateX(3px);
+  transform: translate(2px, -2px);
 }
 
 .gblog-sublinks-row {
@@ -644,6 +654,7 @@ a {
 }
 
 .m9g-cover-blog-card:hover .m9g-cover-blog-icon {
+  background: var(--m9g-accent-hover);
   transform: translate(2px, -2px) scale(1.06);
 }
 
@@ -666,27 +677,6 @@ a {
   line-height: 1.55;
   color: var(--m9g-text-secondary);
   margin: 0;
-}
-
-.m9g-fastsim-cta {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 7px 14px;
-  border-radius: 9999px;
-  background: var(--m9g-accent);
-  color: var(--m9g-accent-contrast);
-  font-family: 'Plus Jakarta Sans Variable', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-  font-size: 12px;
-  font-weight: 800;
-  letter-spacing: 0.02em;
-  box-shadow: var(--m9g-shadow-sm);
-  transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
-}
-
-.m9g-cover-blog-card:hover .m9g-fastsim-cta {
-  transform: translateX(3px);
-  background: var(--m9g-accent-hover);
 }
 
 .m9g-gotop-bar {

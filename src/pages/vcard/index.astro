@@ -10,11 +10,11 @@ import ThemeHead from '../../components/ThemeHead.astro';
   <link rel="canonical" href="https://mincasurong.github.io/vcard/" />
   <meta name="robots" content="index, follow" />
   <meta name="author" content="Minsu (Max) Chang, Ph.D." />
-  <meta name="description" content="Minsu (Max) Chang, Ph.D., Staff Robotics Research Engineer at Samsung Electronics (SAIT). Builds multi-agent Task and Motion Planning (TAMP), Spatial Intelligence, and Physical AI systems with Gemini Robotics-ER 2 and Gemini 4 Carbon. 1st Place at Google Gemini 3 Seoul Hackathon 2026, 21 peer-reviewed papers, and 14 US and KR patents." />
+  <meta name="description" content="Minsu (Max) Chang, Ph.D., Staff Robotics Research Engineer at Samsung Electronics (SAIT). Specializes in flexible and scalable lab and industrial automation, Self-Driving Laboratories (SDLs), autonomous mobile robot navigation (ICRA 2025 OPPA), adaptive liquid transfer (IROS 2026 SPLiT), and motion planning (JKROS 2026). 21 peer-reviewed papers and 14 US and KR patents." />
   <meta property="og:type" content="profile" />
   <meta property="og:url" content="https://mincasurong.github.io/vcard/" />
-  <meta property="og:title" content="Minsu (Max) Chang, Ph.D. · Robotics Research Engineer" />
-  <meta property="og:description" content="Staff Robotics Research Engineer (Ph.D.) at Samsung Electronics, SAIT. Spatial Intelligence, Physical AI, and deterministic multi-arm TAMP with Gemini Robotics-ER 2 and Gemini 4 Carbon." />
+  <meta property="og:title" content="Minsu (Max) Chang, Ph.D. · Robotics &amp; Automation Research Engineer" />
+  <meta property="og:description" content="Staff Robotics Research Engineer (Ph.D.) at Samsung Electronics, SAIT. Flexible &amp; scalable lab automation, Self-Driving Laboratories (SDLs), OPPA mobile navigation (ICRA 2025), SPLiT liquid transfer (IROS 2026), and 14 US/KR patents." />
   <meta property="og:image" content="https://img.youtube.com/vi/PPZ4vgVZlyA/maxresdefault.jpg" />
   <ThemeHead />
   <script type="application/ld+json" is:inline>
@@ -503,12 +503,20 @@ import ThemeHead from '../../components/ThemeHead.astro';
       position: absolute; top: 8px; left: 8px; font-family: var(--font-mono); font-size: 10.5px; font-weight: 800;
       padding: 2px 8px; border-radius: 5px; background: rgba(10, 10, 12, 0.85); color: #ffdb70; border: 1px solid rgba(255, 219, 112, 0.35);
     }
-    .project-body { padding: 14px 16px; display: flex; flex-direction: column; flex: 1; }
-    .project-cat { font-family: var(--font-mono); font-size: 10px; font-weight: 700; text-transform: uppercase; color: var(--accent); margin-bottom: 3px; }
-    .project-title { font-family: var(--font-display); font-size: 1rem; font-weight: 800; color: var(--text-primary); margin-bottom: 5px; line-height: 1.3; }
-    .project-desc { font-size: 12.6px; color: var(--text-muted); margin-bottom: 10px; line-height: 1.5; flex: 1; }
-    .project-tags { display: flex; flex-wrap: wrap; gap: 5px; }
-    .project-tag { font-family: var(--font-mono); font-size: 10px; font-weight: 600; padding: 2px 7px; border-radius: 5px; background: var(--bg-card); border: 1px solid var(--border-card); color: var(--text-secondary); }
+    .project-body { padding: 13px 15px 15px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+    .project-top-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .project-cat { font-family: var(--font-mono); font-size: 10.5px; font-weight: 700; text-transform: uppercase; color: var(--accent); }
+    .project-launch-icon {
+      width: 28px; height: 28px; border-radius: 999px; background: var(--accent-soft);
+      border: 1px solid var(--accent-border); color: var(--accent);
+      display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+      transition: transform 0.18s ease, background-color 0.18s ease, color 0.18s ease;
+    }
+    .project-card:hover .project-launch-icon { background: var(--accent); color: #0a0a0c; transform: translate(2px, -2px); }
+    html.light .project-card:hover .project-launch-icon { color: #ffffff; }
+    .project-title { font-family: var(--font-display); font-size: 0.98rem; font-weight: 800; color: var(--text-primary); margin: 0; line-height: 1.32; }
+    .project-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 2px; }
+    .project-tag { font-family: var(--font-mono); font-size: 10.5px; font-weight: 600; padding: 3px 8px; border-radius: 6px; background: var(--bg-card); border: 1px solid var(--border-card); color: var(--text-secondary); display: inline-flex; align-items: center; gap: 4px; }
 
     .pub-list { display: flex; flex-direction: column; gap: 9px; }
     .pub-row {
@@ -669,10 +677,10 @@ import ThemeHead from '../../components/ThemeHead.astro';
         <header><h2 class="article-title" data-i18n="aboutHeading">About Minsu (Max) Chang, Ph.D.</h2></header>
         <section class="about-text">
           <p data-i18n="aboutP1">
-            I am a Staff Robotics Research Engineer (Ph.D.) at <strong>Samsung Electronics, SAIT</strong>, where I build multi-agent Task and Motion Planning (TAMP), Spatial Intelligence, and autonomous laboratory robotics systems. My current research pairs <strong>Gemini 4 Carbon</strong> and <strong>Gemini Robotics-ER 2</strong> with deterministic kinematic safety shields in NVIDIA Isaac Sim 6.0 and ROS 2 Jazzy, intercepting <code>610/610</code> injected hardware faults before actuation and cutting 3-arm VLA planning API cost by <code>76.6%</code> to <code>$0.01972</code> per 9-block assembly trial.
+            Staff Robotics Research Engineer (Ph.D.) at <strong>Samsung Electronics, SAIT</strong> specializing in flexible and scalable lab and industrial automation, Self-Driving Laboratories (SDLs), autonomous mobile navigation (<em>OPPA</em>, ICRA 2025), adaptive liquid transfer (<em>SPLiT</em>, IROS 2026), and bidirectional motion planning (JKROS 2026).
           </p>
           <p data-i18n="aboutP2">
-            In 2026, I won <strong>1st Place</strong> out of <code>1,500+</code> applicants and 111 finalist teams at the <strong>Google Gemini 3 Seoul Hackathon</strong> with GeminiSpace. Across ten years in robotics, I have published <strong>21 peer-reviewed papers</strong> (IEEE ICRA, IEEE/RSJ IROS, IEEE TNSRE, BioRob, ICORR, JKROS), filed or registered <strong>14 patents</strong> (10 US, 4 KR), and deployed the KFDA-certified <strong>SUBAR</strong> lower-limb exoskeleton across <code>6</code> clinical hospitals in Korea.
+            Published <strong>21 peer-reviewed papers</strong>, filed <strong>14 US and KR patents</strong>, deployed the KFDA-certified <strong>SUBAR</strong> exoskeleton across <code>6</code> hospitals, and won <strong>1st Place</strong> at the Google Gemini 3 Seoul Hackathon 2026.
           </p>
         </section>
 
@@ -739,44 +747,44 @@ import ThemeHead from '../../components/ThemeHead.astro';
 
         <h3 class="section-subtitle" data-i18n="skillsMatrixHeading">Core Research &amp; Engineering Skills</h3>
         <div class="devportfolio-skills">
-          <span class="skill-chip">Multi-Agent Orchestration (Gemini Robotics-ER &amp; 4 Carbon)</span>
-          <span class="skill-chip">Spatial Intelligence &amp; 3D Semantic Grounding</span>
-          <span class="skill-chip">Physical AI &amp; Task and Motion Planning (TAMP)</span>
-          <span class="skill-chip">NVIDIA Isaac Sim &amp; MuJoCo</span>
-          <span class="skill-chip">ROS 2 / MoveIt 2 &amp; Bidirectional Motion Planning</span>
-          <span class="skill-chip">Autonomous Mobile Robot Navigation (ICRA OPPA)</span>
-          <span class="skill-chip">Nonlinear / Adaptive Impedance Control &amp; HRI</span>
-          <span class="skill-chip">Python • C/C++ • MATLAB/Simulink</span>
+          <span class="skill-chip">🧪 Self-Driving Labs (SDL)</span>
+          <span class="skill-chip">⚙ Flexible &amp; Scalable Automation</span>
+          <span class="skill-chip">🧭 Mobile Robot Nav (ICRA OPPA)</span>
+          <span class="skill-chip">💧 Liquid Transfer (IROS SPLiT)</span>
+          <span class="skill-chip">🦾 Multi-Robot TAMP &amp; Motion Planning</span>
+          <span class="skill-chip">🖥 Isaac Sim · MuJoCo · ROS 2 / MoveIt 2</span>
+          <span class="skill-chip">🦿 Impedance Control &amp; HRI (SUBAR)</span>
+          <span class="skill-chip">💻 C/C++ · Python · MATLAB</span>
         </div>
 
         <h3 class="section-subtitle" data-i18n="whatIDoHeading">Research Focus</h3>
         <ul class="service-list">
           <li class="service-item">
-            <div class="service-icon-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="10" rx="2"/><circle cx="12" cy="5" r="2"/><path d="M12 7v4"/></svg></div>
+            <div class="service-icon-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
             <div class="service-content-box">
-              <h4 data-i18n="srv1Title">Multi-Agent TAMP &amp; Physical AI</h4>
-              <p data-i18n="srv1Desc">Decouples Gemini 4 Carbon strategic planning from ROS 2 and MoveIt 2 actuation in Isaac Sim 6.0, intercepting 610/610 pre-dispatch kinematic faults and cutting 3-arm VLA API cost by 76.6% ($0.01972 per trial).</p>
+              <h4 data-i18n="srv1Title">Flexible &amp; Scalable Lab Automation (SAIT)</h4>
+              <p data-i18n="srv1Desc">Self-Driving Labs (SDLs) · Reconfigurable Multi-Robot Workcells · Powder &amp; Liquid Handling · 10 US Patents (US 12,411,092 B2)</p>
             </div>
           </li>
           <li class="service-item">
             <div class="service-icon-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
             <div class="service-content-box">
-              <h4 data-i18n="srv2Title">Spatial Intelligence &amp; Mobile Navigation</h4>
-              <p data-i18n="srv2Desc">Won 1st Place out of 1,500+ applicants at the Google Gemini 3 Seoul Hackathon 2026 with GeminiSpace 2D/3D semantic mapping, and authored OPPA online planner adaptation (IEEE ICRA 2025) and SPLiT liquid transfer motion generation (IEEE/RSJ IROS 2026).</p>
+              <h4 data-i18n="srv2Title">Adaptive Mobile Navigation &amp; Motion Planning</h4>
+              <p data-i18n="srv2Desc">OPPA Online Parameter Adaptation (IEEE ICRA 2025) · SPLiT Liquid Transfer (IEEE/RSJ IROS 2026) · Bidirectional Sampling (JKROS 2026)</p>
             </div>
           </li>
           <li class="service-item">
-            <div class="service-icon-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+            <div class="service-icon-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="10" rx="2"/><circle cx="12" cy="5" r="2"/><path d="M12 7v4"/></svg></div>
             <div class="service-content-box">
-              <h4 data-i18n="srv3Title">Autonomous Lab &amp; Industrial Robotics (SAIT)</h4>
-              <p data-i18n="srv3Desc">Designs bidirectional motion planners (JKROS 2026) and self-driving material synthesis workcells at Samsung Electronics SAIT, backed by 10 US patents including granted patent US 12,411,092 B2.</p>
+              <h4 data-i18n="srv3Title">Multi-Robot TAMP &amp; Spatial Intelligence</h4>
+              <p data-i18n="srv3Desc">Symbolic 3D Grounding · Pre-Dispatch Safety Gate (610/610) · 60 FPS WebGL Digital Twin · 1st Place Gemini 3 Hackathon</p>
             </div>
           </li>
           <li class="service-item">
             <div class="service-icon-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div>
             <div class="service-content-box">
               <h4 data-i18n="srv4Title">Rehabilitation Exoskeletons &amp; Physical HRI</h4>
-              <p data-i18n="srv4Desc">Engineered adaptive impedance controllers and the clinical AI Therapist (IEEE TNSRE 2019, 2020) for the KFDA-certified SUBAR lower-limb exoskeleton, deployed across 6 hospitals and protected by 4 registered KR patents.</p>
+              <p data-i18n="srv4Desc">KFDA-Certified SUBAR Exoskeleton · 6 Clinical Hospitals · AI Therapist (IEEE TNSRE 2019, 2020) · 4 Registered KR Patents</p>
             </div>
           </li>
         </ul>
@@ -798,10 +806,10 @@ import ThemeHead from '../../components/ThemeHead.astro';
               </div>
               <div class="timeline-org">Samsung Electronics, SAIT (Samsung Advanced Institute of Technology)</div>
               <ul class="timeline-bullets">
-                <li>Cut 3-arm Franka FR3 VLA task-planning API cost by <strong>76.6%</strong> (<code>$0.01972</code> vs. <code>$0.08437</code>) in NVIDIA Isaac Sim 6.0 and ROS 2 Jazzy via symbolic 3D <code>/tf</code> grounding and 10-turn pipelined scheduling, and intercepted <strong>610/610</strong> injected kinematic, collision, torque, and zone-lock faults in Project STAMP with <strong>Gemini 4 Carbon</strong> and <strong>Gemini Robotics-ER 2</strong>.</li>
-                <li>Won <strong>1st Place</strong> out of <code>1,500+</code> applicants and 111 finalist teams at the <strong>Google Gemini 3 Seoul Hackathon 2026</strong> by building GeminiSpace indoor 2D/3D semantic navigation (<a href="https://geminispace.mincasurong.com/" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:underline;">Live GeminiSpace App ↗</a> · <a href="https://blog.google/intl/ko-kr/company-news/inside-google/gemini-seoul-hackathon-first/" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:underline;">Google Korea Official Blog Interview ↗</a> · <a href="https://cerebralvalley.ai/e/gemini-3-seoul-hackathon/hackathon/gallery?project=27" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:underline;">Cerebral Valley Winners Gallery ↗</a>).</li>
-                <li>Authored online local-planner parameter adaptation for mobile robot navigation in <strong>IEEE ICRA 2025 (<em>OPPA</em>, 1st Author)</strong> and co-authored phase-partitioned liquid transfer motion generation in <strong>IEEE/RSJ IROS 2026 (<em>SPLiT</em>)</strong> and bidirectional motion planning sampling in <strong>JKROS 2026</strong>.</li>
-                <li>Invented autonomous material synthesis, powder-dispensing, optical monitoring, and dynamic safety-margin transfer workcells across <strong>10 US patents</strong>, including granted patent <code>US 12,411,092 B2</code> and 9 published US applications.</li>
+                <li><strong>🧪 Self-Driving Labs (SDL) &amp; Scalable Automation:</strong> Reconfigurable multi-robot workcells for autonomous material synthesis, solid powder dispensing, liquid processing, and optical inspection.</li>
+                <li><strong>🧭 Adaptive Mobile Robot Navigation (<em>OPPA</em>):</strong> Online local-planner parameter adaptation across dynamic obstacle fields (<strong>IEEE ICRA 2025</strong>, 1st Author).</li>
+                <li><strong>💧 Flexible Manipulation &amp; Motion Planning (<em>SPLiT</em> &amp; <em>KROS</em>):</strong> Phase-partitioned adaptive liquid transfer (<strong>IEEE/RSJ IROS 2026</strong>) and bidirectional motion-planning sampling (<strong>JKROS 2026</strong>).</li>
+                <li><strong>📜 10 US Automation Patents:</strong> Dynamic safety-margin mobile manipulation, automated transfer, and optical monitoring, including granted patent <code>US 12,411,092 B2</code> and 9 US applications.</li>
               </ul>
             </li>
 
@@ -812,9 +820,9 @@ import ThemeHead from '../../components/ThemeHead.astro';
               </div>
               <div class="timeline-org">Sogang University · Robotics &amp; Control Laboratory (Seoul, Korea)</div>
               <ul class="timeline-bullets">
-                <li>Deployed the KFDA-certified <strong>SUBAR</strong> lower-limb rehabilitation exoskeleton across <strong>6 clinical hospitals</strong> in Korea, engineering assist-as-needed adaptive impedance controllers and real-time human-robot interaction software.</li>
-                <li>Built a clinical <strong>AI Therapist</strong> trained on 3 years of stroke-patient and physical-therapist gait telemetry, publishing first-author articles in <strong>IEEE TNSRE</strong> (2019, 2020), <strong>IEEE BioRob 2020</strong>, and <strong>IEEE ICORR 2017</strong>.</li>
-                <li>Registered <strong>4 Korean patents</strong> (<code>10-2262191</code>, <code>10-2218260</code>, <code>10-2132113</code>, and <code>10-1940901</code>) covering motorized gait assistance, lower-body strength training, and HAT-model postural stabilization.</li>
+                <li><strong>🦿 KFDA SUBAR Exoskeleton:</strong> Assist-as-needed adaptive impedance control deployed across <strong>6 clinical hospitals</strong>.</li>
+                <li><strong>🧠 Clinical AI Therapist:</strong> Stroke gait coaching published in <strong>IEEE TNSRE</strong> (2019, 2020), <strong>IEEE BioRob 2020</strong>, and <strong>IEEE ICORR 2017</strong>.</li>
+                <li><strong>📜 4 Registered KR Patents:</strong> Motorized gait assistance, lower-body strength training, and HAT-model postural stabilization (<code>10-2262191</code>, <code>10-2218260</code>, <code>10-2132113</code>, <code>10-1940901</code>).</li>
               </ul>
               <div class="journey-banner" onclick="openLightbox('/screenshots/photos/grad-research-journey.jpg', '2015–2020 Sogang University Rehabilitation Robotics Journey: KFDA Certification, 6-Hospital Clinical Trials, AI Therapist (IEEE TNSRE) & 3D-VR Integration')">
                 <picture><source srcset="/screenshots/photos/grad-research-journey.webp" type="image/webp" /><img src="/screenshots/photos/grad-research-journey.jpg" alt="2015-2020 Rehabilitation Robotics Research Journey" loading="lazy" width="936" height="1059" decoding="async" /></picture>
@@ -833,12 +841,12 @@ import ThemeHead from '../../components/ThemeHead.astro';
             <li class="timeline-item">
               <div class="timeline-header"><h4 class="timeline-item-title">Ph.D. in Mechanical Engineering (Robotics &amp; Control)</h4><span class="timeline-date">2018 · 2022</span></div>
               <div class="timeline-org">Sogang University, Seoul, Republic of Korea</div>
-              <ul class="timeline-bullets"><li>Developed clinical AI therapists, assist-as-needed impedance controllers, and stroke-patient Borg exertion estimators validated across 6 hospital deployments.</li></ul>
+              <ul class="timeline-bullets"><li>Clinical AI Therapist, assist-as-needed impedance control, and Borg exertion estimation (6 hospitals).</li></ul>
             </li>
             <li class="timeline-item">
               <div class="timeline-header"><h4 class="timeline-item-title">M.S. in Mechanical Engineering</h4><span class="timeline-date">2016 · 2018</span></div>
               <div class="timeline-org">Sogang University, Seoul, Republic of Korea</div>
-              <ul class="timeline-bullets"><li>Wrote thesis <em>An assist-as-needed control method of a lower limb exoskeletal robot for active gait training</em> and won the Best Presentation Award at ICCAS 2017.</li></ul>
+              <ul class="timeline-bullets"><li>Assist-as-needed lower-limb exoskeleton control · Best Presentation Award (ICCAS 2017).</li></ul>
             </li>
             <li class="timeline-item">
               <div class="timeline-header"><h4 class="timeline-item-title">B.S. in Mechanical Engineering</h4><span class="timeline-date">2010 · 2016</span></div>
@@ -854,21 +862,9 @@ import ThemeHead from '../../components/ThemeHead.astro';
           </div>
           <ol class="timeline-list">
             <li class="timeline-item">
-              <div class="timeline-header"><h4 class="timeline-item-title">Invited Peer Reviewer · Flagship IEEE Robotics Conferences</h4><span class="timeline-date">2025 · 2027</span></div>
+              <div class="timeline-header"><h4 class="timeline-item-title">Invited Peer Reviewer · Flagship IEEE Conferences &amp; SCIE Journals</h4><span class="timeline-date">2021 · 2027</span></div>
               <ul class="timeline-bullets">
-                <li>Reviews technical manuscripts on mobile navigation, motion planning, and physical human-robot interaction for the <em>IEEE International Conference on Robotics and Automation (ICRA)</em> (2026, 2027) and the <em>IEEE International Conference on Rehabilitation Robotics (ICORR)</em> (2025).</li>
-              </ul>
-            </li>
-            <li class="timeline-item">
-              <div class="timeline-header"><h4 class="timeline-item-title">Invited Peer Reviewer · SCIE Journals</h4><span class="timeline-date">2021 · 2023</span></div>
-              <ul class="timeline-bullets">
-                <li>Evaluated clinical biomechanics, wearable robotics, and physiological estimation manuscripts for the <em>IEEE Journal of Biomedical and Health Informatics (JBHI)</em> (2021, 2022, 2023).</li>
-              </ul>
-            </li>
-            <li class="timeline-item">
-              <div class="timeline-header"><h4 class="timeline-item-title">Professional Memberships</h4><span class="timeline-date">Active</span></div>
-              <ul class="timeline-bullets">
-                <li>Active Member of <em>IEEE</em> and the <em>IEEE Robotics and Automation Society (IEEE RAS)</em>.</li>
+                <li><strong>IEEE ICRA</strong> (2026, 2027) · <strong>IEEE ICORR</strong> (2025) · <strong>IEEE JBHI</strong> (2021, 2022, 2023) · Active Member of <strong>IEEE &amp; IEEE RAS</strong>.</li>
               </ul>
             </li>
           </ol>
@@ -897,120 +893,140 @@ import ThemeHead from '../../components/ThemeHead.astro';
 
         <h3 class="section-subtitle" data-i18n="proficiencyHeading">Core Technical Competencies</h3>
         <div class="skills-card">
-          <div class="skills-item"><div class="title-wrapper"><span>Spatial Intelligence, Physical AI &amp; Multi-Agent TAMP (Gemini)</span><data value="96">96%</data></div><div class="skill-progress-bg"><div class="skill-progress-fill" style="width:96%;"></div></div></div>
+          <div class="skills-item"><div class="title-wrapper"><span>Flexible &amp; Scalable Lab Automation &amp; Self-Driving Labs (SDL)</span><data value="96">96%</data></div><div class="skill-progress-bg"><div class="skill-progress-fill" style="width:96%;"></div></div></div>
           <div class="skills-item"><div class="title-wrapper"><span>ROS 2, MoveIt 2, NVIDIA Isaac Sim &amp; Motion Planning</span><data value="95">95%</data></div><div class="skill-progress-bg"><div class="skill-progress-fill" style="width:95%;"></div></div></div>
           <div class="skills-item"><div class="title-wrapper"><span>Nonlinear, Adaptive Impedance &amp; Exoskeleton Control</span><data value="96">96%</data></div><div class="skill-progress-bg"><div class="skill-progress-fill" style="width:96%;"></div></div></div>
-          <div class="skills-item"><div class="title-wrapper"><span>Autonomous Mobile Robot Navigation &amp; Lab Automation</span><data value="95">95%</data></div><div class="skill-progress-bg"><div class="skill-progress-fill" style="width:95%;"></div></div></div>
+          <div class="skills-item"><div class="title-wrapper"><span>Autonomous Mobile Robot Navigation (ICRA OPPA)</span><data value="95">95%</data></div><div class="skill-progress-bg"><div class="skill-progress-fill" style="width:95%;"></div></div></div>
         </div>
       </article>
 
       <article class="portfolio" data-page="portfolio">
         <header><h2 class="article-title" data-i18n="portfolioHeading">Robotics &amp; Spatial AI Portfolio</h2></header>
         <div class="filter-list" role="tablist">
-          <button class="filter-btn active" onclick="filterProjects('all', this)">All Robotics (10)</button>
-          <button class="filter-btn" onclick="filterProjects('tamp', this)">Physical AI &amp; Multi-Robot TAMP (5)</button>
-          <button class="filter-btn" onclick="filterProjects('spatial', this)">Spatial AI &amp; Mobile Nav (2)</button>
-          <button class="filter-btn" onclick="filterProjects('rehab', this)">Rehabilitation Exoskeletons (3)</button>
+          <button class="filter-btn active" onclick="filterProjects('all', this)">All (10)</button>
+          <button class="filter-btn" onclick="filterProjects('tamp', this)">Multi-Robot TAMP (5)</button>
+          <button class="filter-btn" onclick="filterProjects('spatial', this)">Mobile Nav &amp; Spatial (2)</button>
+          <button class="filter-btn" onclick="filterProjects('rehab', this)">Exoskeletons (3)</button>
         </div>
 
         <div class="project-grid">
           <a href="https://youtu.be/hzUlLTtfd7M" target="_blank" rel="noopener" class="project-card active" data-category="spatial">
-            <div class="project-thumb"><span class="project-index">01 • 1st Place Gemini 3 Hackathon</span><img src="https://img.youtube.com/vi/hzUlLTtfd7M/maxresdefault.jpg" alt="GeminiSpace Spatial AI" loading="lazy" /></div>
+            <div class="project-thumb"><span class="project-index">01 • 1st Place Hackathon</span><img src="https://img.youtube.com/vi/hzUlLTtfd7M/maxresdefault.jpg" alt="GeminiSpace Spatial AI" loading="lazy" /></div>
             <div class="project-body">
-              <div class="project-cat">Spatial Intelligence • Google Hackathon 1st Place</div>
-              <h3 class="project-title">GeminiSpace: Indoor 2D/3D Semantic Spatial Navigation</h3>
-              <p class="project-desc">Won 1st Place out of 1,500+ applicants and 111 finalist teams at the Google Gemini 3 Seoul Hackathon 2026. Converts indoor room photographs into an interactive 2D and 3D semantic navigation map.</p>
-              <div class="project-tags"><span class="project-tag">Gemini 3</span><span class="project-tag">Spatial Intelligence</span><span class="project-tag">Semantic Map</span></div>
+              <div class="project-top-row">
+                <div class="project-cat">🧭 Spatial Navigation</div>
+                <span class="project-launch-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
+              </div>
+              <h3 class="project-title">GeminiSpace: 2D/3D Indoor Semantic Map</h3>
+              <div class="project-tags"><span class="project-tag">🏆 1st / 1,500+</span><span class="project-tag">🗺 360° SLAM</span><span class="project-tag">🌐 Live Web App</span></div>
             </div>
           </a>
 
           <a href="https://www.youtube.com/watch?v=PPZ4vgVZlyA" target="_blank" rel="noopener" class="project-card active" data-category="tamp">
-            <div class="project-thumb"><span class="project-index">02 • 3-Arm FR3 TAMP</span><img src="https://img.youtube.com/vi/PPZ4vgVZlyA/maxresdefault.jpg" alt="Gemini Robotics ER-2 vs Gemini 4 Carbon" loading="lazy" /></div>
+            <div class="project-thumb"><span class="project-index">02 • 3-Arm FR3 TAMP</span><img src="https://img.youtube.com/vi/PPZ4vgVZlyA/maxresdefault.jpg" alt="Multi-Robot Task Planner Benchmark" loading="lazy" /></div>
             <div class="project-body">
-              <div class="project-cat">Physical AI &amp; Multi-Agent TAMP</div>
-              <h3 class="project-title">Gemini Robotics-ER 2 vs. Gemini 4 Carbon: Multi-Robot Task Planner Benchmark</h3>
-              <p class="project-desc">Cuts 9-block tower assembly API cost by 76.6% ($0.01972 vs. $0.08437) across three Franka FR3 arms in NVIDIA Isaac Sim 6.0 and ROS 2 Jazzy using zero-RGB 3D /tf grounding and a 10-turn pipelined schedule.</p>
-              <div class="project-tags"><span class="project-tag">Gemini Robotics-ER 2</span><span class="project-tag">Gemini 4 Carbon</span><span class="project-tag">Isaac Sim 6.0</span><span class="project-tag">ROS 2</span></div>
+              <div class="project-top-row">
+                <div class="project-cat">⚙ Multi-Arm TAMP</div>
+                <span class="project-launch-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
+              </div>
+              <h3 class="project-title">3-Arm FR3 Pipelined Task Planner Benchmark</h3>
+              <div class="project-tags"><span class="project-tag">🦾 3x FR3</span><span class="project-tag">📐 3D /tf Only</span><span class="project-tag">⚡ 10-Turn Pipe</span><span class="project-tag">💰 -76.6% Cost</span></div>
             </div>
           </a>
 
           <a href="https://www.youtube.com/watch?v=q-D9H9anNl8" target="_blank" rel="noopener" class="project-card active" data-category="tamp">
             <div class="project-thumb"><span class="project-index">03 • EP 12 Multi-Robot</span><img src="https://img.youtube.com/vi/q-D9H9anNl8/hqdefault.jpg" alt="EP 12 Multi Robot Collaboration" loading="lazy" /></div>
             <div class="project-body">
-              <div class="project-cat">Multi-Robot Manipulation</div>
-              <h3 class="project-title">EP 12. Multi-Robot Collaboration with Gemini Robotics-ER 2 &amp; Isaac Sim</h3>
-              <p class="project-desc">Coordinates three 7-DoF Franka FR3 manipulators to assemble multi-block geometric formations in Isaac Sim, enforcing pre-dispatch kinematic and zone-mutex verification across a React Flow task DAG.</p>
-              <div class="project-tags"><span class="project-tag">3x Franka FR3</span><span class="project-tag">React Flow DAG</span><span class="project-tag">Isaac Sim</span></div>
+              <div class="project-top-row">
+                <div class="project-cat">🦾 Cooperative Assembly</div>
+                <span class="project-launch-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
+              </div>
+              <h3 class="project-title">EP 12. 3-Arm Cooperative Formation Assembly</h3>
+              <div class="project-tags"><span class="project-tag">🦾 3x FR3</span><span class="project-tag">🔀 React Flow DAG</span><span class="project-tag">🛡 Zone Mutex</span><span class="project-tag">🖥 Isaac Sim</span></div>
             </div>
           </a>
 
           <a href="https://www.youtube.com/watch?v=stxaWN7Ct8Y" target="_blank" rel="noopener" class="project-card active" data-category="tamp">
             <div class="project-thumb"><span class="project-index">04 • EP 11 Digital Twin</span><img src="https://img.youtube.com/vi/stxaWN7Ct8Y/maxresdefault.jpg" alt="EP 11 FR3 React Flow Digital Twin" loading="lazy" /></div>
             <div class="project-body">
-              <div class="project-cat">Digital Twin &amp; TAMP</div>
-              <h3 class="project-title">EP 11. Cooperative FR3 Manipulation &amp; React Flow Digital Twin</h3>
-              <p class="project-desc">Synchronizes closed-loop multi-arm task execution in NVIDIA Isaac Sim and ROS 2 with a live React Flow digital twin, intercepting 610/610 injected kinematic, collision, and torque faults in Project STAMP.</p>
-              <div class="project-tags"><span class="project-tag">Gemini Robotics-ER 2</span><span class="project-tag">Digital Twin</span><span class="project-tag">ROS 2</span></div>
+              <div class="project-top-row">
+                <div class="project-cat">🖥 Digital Twin</div>
+                <span class="project-launch-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
+              </div>
+              <h3 class="project-title">EP 11. Closed-Loop FR3 &amp; React Flow Digital Twin</h3>
+              <div class="project-tags"><span class="project-tag">🛡 610/610 Gate</span><span class="project-tag">🔄 Write-Back</span><span class="project-tag">🤖 ROS 2</span></div>
             </div>
           </a>
 
           <a href="https://www.youtube.com/watch?v=MzAGXiZmrdY" target="_blank" rel="noopener" class="project-card active" data-category="tamp">
             <div class="project-thumb"><span class="project-index">05 • EP 10 VLA Control</span><img src="https://img.youtube.com/vi/MzAGXiZmrdY/maxresdefault.jpg" alt="EP 10 Natural Language VLA" loading="lazy" /></div>
             <div class="project-body">
-              <div class="project-cat">Vision-Language-Action (VLA)</div>
-              <h3 class="project-title">EP 10. Natural Language to Multi-Robot Execution in Isaac Sim &amp; ROS 2</h3>
-              <p class="project-desc">Compiles natural-language assembly instructions into collision-free multi-arm joint trajectories in Isaac Sim and ROS 2 via 50 Hz damped least-squares inverse kinematics.</p>
-              <div class="project-tags"><span class="project-tag">VLA</span><span class="project-tag">Isaac Sim</span><span class="project-tag">ROS 2</span></div>
+              <div class="project-top-row">
+                <div class="project-cat">🤖 VLA Manipulation</div>
+                <span class="project-launch-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
+              </div>
+              <h3 class="project-title">EP 10. Natural Language to Multi-Arm 50 Hz DLS IK</h3>
+              <div class="project-tags"><span class="project-tag">💬 NL-to-IK</span><span class="project-tag">⚡ 50 Hz DLS IK</span><span class="project-tag">🖥 Isaac Sim</span><span class="project-tag">🤖 ROS 2</span></div>
             </div>
           </a>
 
           <a href="https://youtu.be/PrO-w9BRhEA" target="_blank" rel="noopener" class="project-card active" data-category="tamp">
             <div class="project-thumb"><span class="project-index">06 • Imitation Learning</span><img src="https://img.youtube.com/vi/PrO-w9BRhEA/maxresdefault.jpg" alt="MuJoCo robomimic Imitation Learning" loading="lazy" /></div>
             <div class="project-body">
-              <div class="project-cat">Robot Learning &amp; Manipulation</div>
-              <h3 class="project-title">Imitation Learning Manipulation Policy in MuJoCo &amp; robomimic</h3>
-              <p class="project-desc">Trains and evaluates visuomotor manipulation policies from human teleoperation demonstrations in MuJoCo physics simulation with robomimic.</p>
-              <div class="project-tags"><span class="project-tag">MuJoCo</span><span class="project-tag">robomimic</span><span class="project-tag">Imitation Learning</span></div>
+              <div class="project-top-row">
+                <div class="project-cat">🎯 Policy Learning</div>
+                <span class="project-launch-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
+              </div>
+              <h3 class="project-title">Visuomotor Imitation Learning in MuJoCo</h3>
+              <div class="project-tags"><span class="project-tag">🎮 Teleop Demos</span><span class="project-tag">⚙ MuJoCo</span><span class="project-tag">🧠 robomimic</span></div>
             </div>
           </a>
 
           <a href="https://www.youtube.com/watch?v=NeVCd3w2vmk" target="_blank" rel="noopener" class="project-card active" data-category="spatial">
-            <div class="project-thumb"><span class="project-index">07 • Autonomous Mobile Nav</span><img src="https://img.youtube.com/vi/NeVCd3w2vmk/maxresdefault.jpg" alt="BARN Benchmark Path Planning" loading="lazy" /></div>
+            <div class="project-thumb"><span class="project-index">07 • ICRA 2025 OPPA</span><img src="https://img.youtube.com/vi/NeVCd3w2vmk/maxresdefault.jpg" alt="BARN Benchmark Path Planning" loading="lazy" /></div>
             <div class="project-body">
-              <div class="project-cat">Mobile Robot Navigation (ICRA OPPA)</div>
-              <h3 class="project-title">BARN Benchmark Autonomous Navigation &amp; Dynamic Obstacle Avoidance</h3>
-              <p class="project-desc">Adapts local planner inflation and velocity parameters online across dense obstacle fields on the BARN benchmark, forming the experimental core of our first-author IEEE ICRA 2025 OPPA paper.</p>
-              <div class="project-tags"><span class="project-tag">ICRA 2025 OPPA</span><span class="project-tag">BARN Benchmark</span><span class="project-tag">ROS Nav</span></div>
+              <div class="project-top-row">
+                <div class="project-cat">🧭 Mobile Robot Nav</div>
+                <span class="project-launch-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
+              </div>
+              <h3 class="project-title">OPPA: Online Planner Adaptation on BARN</h3>
+              <div class="project-tags"><span class="project-tag">📄 ICRA 2025</span><span class="project-tag">🧭 BARN Bench</span><span class="project-tag">⚡ Online Tuning</span></div>
             </div>
           </a>
 
           <a href="https://youtu.be/lkfVqltgM94" target="_blank" rel="noopener" class="project-card active" data-category="rehab">
             <div class="project-thumb"><span class="project-index">08 • IEEE TNSRE</span><img src="https://img.youtube.com/vi/lkfVqltgM94/maxresdefault.jpg" alt="AI Therapist IEEE TNSRE" loading="lazy" /></div>
             <div class="project-body">
-              <div class="project-cat">Clinical Rehabilitation Robotics</div>
-              <h3 class="project-title">AI Therapist: Expert Verbal Cues for Robot-Assisted Gait Training</h3>
-              <p class="project-desc">Generates timed verbal coaching cues and adaptive gait parameters modeled on physical therapists across 3 years of stroke clinical trials (IEEE TNSRE 2020, 1st Author).</p>
-              <div class="project-tags"><span class="project-tag">IEEE TNSRE</span><span class="project-tag">AI Therapist</span><span class="project-tag">Physical HRI</span></div>
+              <div class="project-top-row">
+                <div class="project-cat">🧠 Clinical Rehab AI</div>
+                <span class="project-launch-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
+              </div>
+              <h3 class="project-title">AI Therapist: Expert Verbal Cues for Gait Rehab</h3>
+              <div class="project-tags"><span class="project-tag">📄 IEEE TNSRE</span><span class="project-tag">🗣 Verbal Cueing</span><span class="project-tag">🏥 Stroke Trials</span></div>
             </div>
           </a>
 
           <a href="https://www.youtube.com/watch?v=XMZuWDLkngs" target="_blank" rel="noopener" class="project-card active" data-category="rehab">
             <div class="project-thumb"><span class="project-index">09 • KFDA Exoskeleton</span><img src="https://img.youtube.com/vi/XMZuWDLkngs/maxresdefault.jpg" alt="VR Lower Limb Exoskeleton" loading="lazy" /></div>
             <div class="project-body">
-              <div class="project-cat">Wearable Medical Robotics</div>
+              <div class="project-top-row">
+                <div class="project-cat">🦿 Wearable Robotics</div>
+                <span class="project-launch-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
+              </div>
               <h3 class="project-title">VR-Integrated Lower-Limb Exoskeleton (SUBAR)</h3>
-              <p class="project-desc">Deploys the KFDA-certified SUBAR lower-limb exoskeleton across 6 Korean hospitals with synchronized 3D virtual-reality gait biofeedback.</p>
-              <div class="project-tags"><span class="project-tag">KFDA Certified</span><span class="project-tag">SUBAR</span><span class="project-tag">VR Biofeedback</span></div>
+              <div class="project-tags"><span class="project-tag">🏥 6 Hospitals</span><span class="project-tag">✅ KFDA Certified</span><span class="project-tag">🥽 VR Biofeedback</span></div>
             </div>
           </a>
 
           <a href="https://www.youtube.com/watch?v=OgSCmBr1n7c" target="_blank" rel="noopener" class="project-card active" data-category="rehab">
             <div class="project-thumb"><span class="project-index">10 • Adaptive Impedance</span><img src="https://img.youtube.com/vi/OgSCmBr1n7c/maxresdefault.jpg" alt="Adaptive Impedance Control Exoskeleton" loading="lazy" /></div>
             <div class="project-body">
-              <div class="project-cat">Nonlinear &amp; Impedance Control</div>
-              <h3 class="project-title">Assist-as-Needed Adaptive Impedance Exoskeleton Control</h3>
-              <p class="project-desc">Regulates lower-limb joint assistance along virtual spring-damper gait tunnels using reinforcement-learned impedance schedules so patients contribute active voluntary torque.</p>
-              <div class="project-tags"><span class="project-tag">Impedance Control</span><span class="project-tag">Assist-as-Needed</span><span class="project-tag">Exoskeleton</span></div>
+              <div class="project-top-row">
+                <div class="project-cat">⚙ Nonlinear Control</div>
+                <span class="project-launch-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
+              </div>
+              <h3 class="project-title">Assist-as-Needed Adaptive Impedance Control</h3>
+              <div class="project-tags"><span class="project-tag">🎛 Impedance Ctrl</span><span class="project-tag">🦿 Assist-as-Needed</span><span class="project-tag">📜 4 KR Patents</span></div>
             </div>
           </a>
         </div>
@@ -1145,7 +1161,7 @@ import ThemeHead from '../../components/ThemeHead.astro';
         'ITEM1.X-ABLabel:Google Scholar',
         'ITEM2.URL:https://www.linkedin.com/in/mincasurong/',
         'ITEM2.X-ABLabel:LinkedIn',
-        'NOTE:Robotics Research Engineer (Ph.D.) at Samsung Electronics, SAIT | Spatial Intelligence, Physical AI & Multi-Agent TAMP with Gemini Models',
+        'NOTE:Robotics Research Engineer (Ph.D.) at Samsung Electronics, SAIT | Flexible & Scalable Lab Automation, Self-Driving Labs (SDLs), OPPA (ICRA 2025) & SPLiT (IROS 2026)',
         'END:VCARD'
       ].join('\r\n');
       const blob = new Blob([vcf], { type: 'text/vcard;charset=utf-8' });
@@ -1168,18 +1184,18 @@ import ThemeHead from '../../components/ThemeHead.astro';
         navVcard: "CV", navTutorials: "Tutorials", navBlog: "Blog", navArchive: "Archive", navPortfolio: "Main Portal",
         tabAbout: "About", tabResume: "Resume", tabPortfolio: "Portfolio", tabPubs: "Publications & IP",
         aboutHeading: "About Minsu (Max) Chang, Ph.D.",
-        aboutP1: "I am a Staff Robotics Research Engineer (Ph.D.) at Samsung Electronics, SAIT, where I build multi-agent Task and Motion Planning (TAMP), Spatial Intelligence, and autonomous laboratory robotics systems. My current research pairs Gemini 4 Carbon and Gemini Robotics-ER 2 with deterministic kinematic safety shields in NVIDIA Isaac Sim 6.0 and ROS 2 Jazzy, intercepting 610/610 injected hardware faults before actuation and cutting 3-arm VLA planning API cost by 76.6% to $0.01972 per 9-block assembly trial.",
-        aboutP2: "In 2026, I won 1st Place out of 1,500+ applicants and 111 finalist teams at the Google Gemini 3 Seoul Hackathon with GeminiSpace. Across ten years in robotics, I have published 21 peer-reviewed papers (IEEE ICRA, IEEE/RSJ IROS, IEEE TNSRE, BioRob, ICORR, JKROS), filed or registered 14 patents (10 US, 4 KR), and deployed the KFDA-certified SUBAR lower-limb exoskeleton across 6 clinical hospitals in Korea.",
+        aboutP1: "Staff Robotics Research Engineer (Ph.D.) at Samsung Electronics, SAIT specializing in flexible and scalable lab and industrial automation, Self-Driving Laboratories (SDLs), autonomous mobile navigation (OPPA, ICRA 2025), adaptive liquid transfer (SPLiT, IROS 2026), and bidirectional motion planning (JKROS 2026).",
+        aboutP2: "Published 21 peer-reviewed papers, filed 14 US and KR patents, deployed the KFDA-certified SUBAR exoskeleton across 6 hospitals, and won 1st Place at the Google Gemini 3 Seoul Hackathon 2026.",
         skillsMatrixHeading: "Core Research & Engineering Skills",
         whatIDoHeading: "Research Focus",
-        srv1Title: "Multi-Agent TAMP & Physical AI",
-        srv1Desc: "Decouples Gemini 4 Carbon strategic planning from ROS 2 and MoveIt 2 actuation in Isaac Sim 6.0, intercepting 610/610 pre-dispatch kinematic faults and cutting 3-arm VLA API cost by 76.6% ($0.01972 per trial).",
-        srv2Title: "Spatial Intelligence & Mobile Navigation",
-        srv2Desc: "Won 1st Place out of 1,500+ applicants at the Google Gemini 3 Seoul Hackathon 2026 with GeminiSpace 2D/3D semantic mapping, and authored OPPA online planner adaptation (IEEE ICRA 2025) and SPLiT liquid transfer motion generation (IEEE/RSJ IROS 2026).",
-        srv3Title: "Autonomous Lab & Industrial Robotics (SAIT)",
-        srv3Desc: "Designs bidirectional motion planners (JKROS 2026) and self-driving material synthesis workcells at Samsung Electronics SAIT, backed by 10 US patents including granted patent US 12,411,092 B2.",
+        srv1Title: "Flexible & Scalable Lab Automation (SAIT)",
+        srv1Desc: "Self-Driving Labs (SDLs) · Reconfigurable Multi-Robot Workcells · Powder & Liquid Handling · 10 US Patents (US 12,411,092 B2)",
+        srv2Title: "Adaptive Mobile Navigation & Motion Planning",
+        srv2Desc: "OPPA Online Parameter Adaptation (IEEE ICRA 2025) · SPLiT Liquid Transfer (IEEE/RSJ IROS 2026) · Bidirectional Sampling (JKROS 2026)",
+        srv3Title: "Multi-Robot TAMP & Spatial Intelligence",
+        srv3Desc: "Symbolic 3D Grounding · Pre-Dispatch Safety Gate (610/610) · 60 FPS WebGL Digital Twin · 1st Place Gemini 3 Hackathon",
         srv4Title: "Rehabilitation Exoskeletons & Physical HRI",
-        srv4Desc: "Engineered adaptive impedance controllers and the clinical AI Therapist (IEEE TNSRE 2019, 2020) for the KFDA-certified SUBAR lower-limb exoskeleton, deployed across 6 hospitals and protected by 4 registered KR patents.",
+        srv4Desc: "KFDA-Certified SUBAR Exoskeleton · 6 Clinical Hospitals · AI Therapist (IEEE TNSRE 2019, 2020) · 4 Registered KR Patents",
         resumeHeading: "Curriculum Vitae",
         expHeading: "Professional Research Experience",
         eduHeading: "Education",
@@ -1192,25 +1208,25 @@ import ThemeHead from '../../components/ThemeHead.astro';
       ko: {
         headerBrand: "Curriculum Vitae",
         navVcard: "CV", navTutorials: "튜토리얼", navBlog: "블로그", navArchive: "아카이브", navPortfolio: "메인 포털",
-        tabAbout: "소개", tabResume: "이력서 (CV)", tabPortfolio: "로보틱스 포트폴리오", tabPubs: "논문 & 특허",
+        tabAbout: "소개", tabResume: "이력서 (CV)", tabPortfolio: "포트폴리오", tabPubs: "논문 & 특허",
         aboutHeading: "장민수 박사 (Minsu 'Max' Chang, Ph.D.)",
-        aboutP1: "삼성전자 SAIT(종합기술원) Staff 로보틱스 리서치 엔지니어(공학박사)로서 다중 에이전트 작업·모션 플래닝(TAMP), 공간 지능(Spatial Intelligence), 자율 실험실 로보틱스 시스템을 연구·개발하고 있습니다. NVIDIA Isaac Sim 6.0 및 ROS 2 Jazzy 환경에서 Gemini 4 Carbon과 Gemini Robotics-ER 2를 결정론적 기구학 안전 게이트와 결합하여, 610/610건의 주입 하드웨어 결함을 실행 전 100% 차단하고 3대 로봇 팔 VLA 플래닝 API 비용을 76.6% 절감($0.01972)했습니다.",
-        aboutP2: "2026년 Google Gemini 3 서울 해커톤에서 1,500명 이상의 지원자(본선 111개 팀) 중 최종 1위를 수상했습니다(GeminiSpace). 지난 10년간 IEEE ICRA, IEEE/RSJ IROS, IEEE TNSRE, BioRob, ICORR, JKROS 등에 학술논문 21편을 발표하고 한·미 특허 14건(미국 10건, 한국 등록 4건)을 출원·등록했으며, 식약처(KFDA) 인증 하지 재활 외골격 로봇 SUBAR를 국내 6개 병원에 임상 보급했습니다.",
-        skillsMatrixHeading: "핵심 연구 및 엔지니어링 역량",
+        aboutP1: "삼성전자 SAIT(종합기술원) Staff 로보틱스 리서치 엔지니어(공학박사)로서 유연하고 확장 가능한 실험실·산업 자동화, 자율 실험실(SDL), 자율주행 내비게이션(OPPA, ICRA 2025), 액체 이송 조작(SPLiT, IROS 2026) 및 양방향 모션 플래닝(JKROS 2026)을 연구·개발하고 있습니다.",
+        aboutP2: "학술논문 21편 발표, 한·미 특허 14건 출원·등록, 식약처(KFDA) 인증 하지 외골격 로봇 SUBAR 국내 6개 병원 임상 보급, Google Gemini 3 서울 해커톤 2026 최종 1위 수상.",
+        skillsMatrixHeading: "핵심 연구 및 엔지니어링 키워드",
         whatIDoHeading: "핵심 연구 분야",
-        srv1Title: "다중 에이전트 TAMP 및 피지컬 AI",
-        srv1Desc: "Isaac Sim 6.0에서 Gemini 4 Carbon 상위 전략 추론과 ROS 2 및 MoveIt 2 구동을 분리하여, 실행 전 기구학 결함 610/610건을 차단하고 3대 로봇 팔 VLA API 비용을 76.6%($0.01972) 절감합니다.",
-        srv2Title: "공간 지능 및 자율주행 내비게이션",
-        srv2Desc: "GeminiSpace 실내 2D/3D 시맨틱 매핑으로 Google Gemini 3 서울 해커톤 2026 1위(1,500+ 지원자)를 차지했으며, 온라인 플래너 파라미터 적응(IEEE ICRA 2025 OPPA) 및 액체 이송 모션 생성(IEEE/RSJ IROS 2026 SPLiT)을 발표했습니다.",
-        srv3Title: "자율 실험실 및 산업용 로보틱스 (SAIT)",
-        srv3Desc: "삼성전자 SAIT에서 양방향 모션 플래닝 샘플링(JKROS 2026)과 자율 소재 합성 로봇 워크셀을 설계하며, 미국 등록 특허 US 12,411,092 B2를 포함한 미국 특허 10건을 보유하고 있습니다.",
-        srv4Title: "재활 외골격 로봇 및 물리적 인간-로봇 상호작용",
-        srv4Desc: "국내 6개 병원에 보급된 식약처(KFDA) 인증 하지 외골격 로봇 SUBAR의 적응형 임피던스 제어기와 임상 AI 치료사(IEEE TNSRE 2019, 2020)를 개발하고 한국 등록 특허 4건을 확보했습니다.",
+        srv1Title: "유연·확장형 실험실 자동화 (SAIT)",
+        srv1Desc: "자율 실험실(SDL) · 재구성형 다중 로봇 워크셀 · 분말/액체 핸들링 · 미국 특허 10건 (US 12,411,092 B2)",
+        srv2Title: "적응형 모바일 내비게이션 & 모션 플래닝",
+        srv2Desc: "OPPA 온라인 파라미터 적응 (IEEE ICRA 2025) · SPLiT 액체 이송 (IEEE/RSJ IROS 2026) · 양방향 샘플링 (JKROS 2026)",
+        srv3Title: "다중 로봇 TAMP & 공간 지능",
+        srv3Desc: "3D 심볼릭 그라운딩 · 실행 전 안전 게이트 (610/610) · 60 FPS WebGL 디지털 트윈 · Gemini 3 해커톤 1위",
+        srv4Title: "재활 외골격 로봇 & 물리적 HRI",
+        srv4Desc: "KFDA 인증 SUBAR 외골격 · 6개 임상 병원 보급 · 임상 AI 치료사 (IEEE TNSRE 2019, 2020) · 한국 등록특허 4건",
         resumeHeading: "연구 경력 및 학력 (Curriculum Vitae)",
         expHeading: "주요 연구 경력",
         eduHeading: "학력 사항",
-        leadershipHeading: "학술 리더십 및 국제 학술지·학회 심사위원",
-        certHeading: "NVIDIA 딥러닝 인스티튜트 (DLI) 공인 자격",
+        leadershipHeading: "학술 리더십 및 심사위원",
+        certHeading: "NVIDIA DLI 공인 자격",
         proficiencyHeading: "핵심 도메인 역량",
         portfolioHeading: "로보틱스 & 공간 지능 포트폴리오",
         pubsHeading: "학술논문 (21편) & 특허 (14건)"
@@ -1218,25 +1234,25 @@ import ThemeHead from '../../components/ThemeHead.astro';
       ja: {
         headerBrand: "Curriculum Vitae",
         navVcard: "CV", navTutorials: "チュートリアル", navBlog: "ブログ", navArchive: "アーカイブ", navPortfolio: "メインポータル",
-        tabAbout: "概要", tabResume: "経歴・学歴", tabPortfolio: "ロボティクス実績", tabPubs: "論文 & 特許",
+        tabAbout: "概要", tabResume: "経歴・学歴", tabPortfolio: "ポートフォリオ", tabPubs: "論文 & 特許",
         aboutHeading: "Minsu (Max) Chang, Ph.D.",
-        aboutP1: "Samsung Electronics SAIT の Staff ロボティクス研究エンジニア（工学博士）として、マルチエージェント Task and Motion Planning (TAMP)、空間知能、自律ラボロボティクスを開発しています。NVIDIA Isaac Sim 6.0 と ROS 2 Jazzy 上で Gemini 4 Carbon および Gemini Robotics-ER 2 に決定論的運動学シールドを統合し、ディスパッチ前のハードウェアフォルト 610/610 件を遮断するとともに、3アーム VLA 計画の API コストを 76.6% 削減（1試行あたり $0.01972）しました。",
-        aboutP2: "2026年には GeminiSpace により Google Gemini 3 ソウルハッカソンで応募 1,500 名超（ファイナリスト 111 チーム）の中から第 1 位を獲得しました。これまでに査読付き論文 21 編（IEEE ICRA、IEEE/RSJ IROS、IEEE TNSRE、BioRob、ICORR、JKROS）と日米韓領域にまたがる米国・韓国特許 14 件（米国 10 件、韓国登録 4 件）を発表し、KFDA 認証の下肢リハビリ外骨格ロボット SUBAR を韓国 6 病院へ臨床導入しました。",
-        skillsMatrixHeading: "コア研究・技術スキル",
+        aboutP1: "Samsung Electronics SAIT の Staff ロボティクス研究エンジニア（工学博士）。柔軟かつスケーラブルなラボ・産業自動化、自律駆動型実験室 (SDL)、自律移動ナビゲーション (OPPA, ICRA 2025)、適応液体移送 (SPLiT, IROS 2026)、双方向モーションプランニング (JKROS 2026) を専門としています。",
+        aboutP2: "査読付き論文 21 編、日米韓領域の米国・韓国特許 14 件、KFDA 認証 SUBAR 外骨格ロボットの 6 病院導入、Google Gemini 3 ソウルハッカソン 2026 第 1 位。",
+        skillsMatrixHeading: "コア研究・技術キーワード",
         whatIDoHeading: "主要研究領域",
-        srv1Title: "マルチエージェント TAMP & フィジカル AI",
-        srv1Desc: "Isaac Sim 6.0 上で Gemini 4 Carbon の戦略計画と ROS 2 / MoveIt 2 制御を分離し、610/610 件の運動学フォルトを事前遮断しつつ 3 アーム VLA API コストを 76.6%（$0.01972）削減します。",
-        srv2Title: "空間知能 & 自律移動ナビゲーション",
-        srv2Desc: "GeminiSpace の 2D/3D セマンティックマップで Google Gemini 3 ソウルハッカソン第 1 位（1,500 名超中）を受賞し、OPPA 適応航法（IEEE ICRA 2025）と SPLiT 液体移送計画（IEEE/RSJ IROS 2026）を発表しました。",
-        srv3Title: "自律ラボ & 産業用ロボティクス (SAIT)",
-        srv3Desc: "Samsung Electronics SAIT にて双方向モーションプランニング（JKROS 2026）および自律材料合成ロボットセルを設計し、米国登録特許 US 12,411,092 B2 を含む米国特許 10 件を創出しています。",
+        srv1Title: "柔軟・スケーラブルなラボ自動化 (SAIT)",
+        srv1Desc: "自律実験室 (SDL) · 再構成可能マルチロボットセル · 粉末/液体処理 · 米国特許 10 件 (US 12,411,092 B2)",
+        srv2Title: "適応移動ナビゲーション & モーション計画",
+        srv2Desc: "OPPA オンライン適応航法 (IEEE ICRA 2025) · SPLiT 液体移送 (IEEE/RSJ IROS 2026) · 双方向サンプリング (JKROS 2026)",
+        srv3Title: "マルチロボット TAMP & 空間知能",
+        srv3Desc: "3D シンボリック接地 · 事前安全ゲート (610/610) · 60 FPS WebGL デジタルツイン · Gemini 3 ハッカソン第 1 位",
         srv4Title: "リハビリ外骨格ロボット & 物理的 HRI",
-        srv4Desc: "韓国 6 病院に臨床導入された KFDA 認証外骨格ロボット SUBAR 向けに、適応インピーダンス制御と臨床 AI セラピスト（IEEE TNSRE 2019, 2020）を開発し、韓国登録特許 4 件を取得しました。",
+        srv4Desc: "KFDA 認証 SUBAR 外骨格 · 6 病院導入 · 臨床 AI セラピスト (IEEE TNSRE 2019, 2020) · 韓国登録特許 4 件",
         resumeHeading: "職務経歴・学歴 (Curriculum Vitae)",
         expHeading: "研究キャリア",
         eduHeading: "学歴",
         leadershipHeading: "学術貢献・査読委員歴",
-        certHeading: "NVIDIA Deep Learning Institute (DLI) 認定資格",
+        certHeading: "NVIDIA DLI 認定資格",
         proficiencyHeading: "専門技術コンピテンシー",
         portfolioHeading: "ロボティクス & 空間知能ポートフォリオ",
         pubsHeading: "発表論文 (21) & 特許 (14)"
@@ -1244,25 +1260,25 @@ import ThemeHead from '../../components/ThemeHead.astro';
       zh: {
         headerBrand: "Curriculum Vitae",
         navVcard: "CV", navTutorials: "教程", navBlog: "博客", navArchive: "档案库", navPortfolio: "主门户",
-        tabAbout: "关于", tabResume: "履历 (CV)", tabPortfolio: "机器人作品集", tabPubs: "论文与专利",
+        tabAbout: "关于", tabResume: "履历 (CV)", tabPortfolio: "作品集", tabPubs: "论文与专利",
         aboutHeading: "Minsu (Max) Chang, Ph.D.",
-        aboutP1: "我是三星电子 SAIT（综合技术院）资深机器人研究工程师（工学博士），专注于多智能体任务与运动规划 (TAMP)、空间智能以及自主实验室机器人系统。在 NVIDIA Isaac Sim 6.0 与 ROS 2 Jazzy 中，我将 Gemini 4 Carbon 和 Gemini Robotics-ER 2 与确定性运动学安全护盾结合，在下发前 100% 拦截 610/610 次注入硬件故障，并将三机械臂 VLA 规划 API 成本降低 76.6%（单次实验 $0.01972）。",
-        aboutP2: "2026 年，我凭借 GeminiSpace 在 Google Gemini 3 首尔黑客松中从 1,500 余名申请者（111 支决赛团队）中夺得第一名。十年机器人研发期间，我发表了 21 篇同行评审论文（IEEE ICRA、IEEE/RSJ IROS、IEEE TNSRE、BioRob、ICORR、JKROS），申请及授权 14 项美韩专利（美国 10 项、韩国授权 4 项），并将 KFDA 认证的 SUBAR 下肢康复外骨骼部署至韩国 6 家临床医院。",
-        skillsMatrixHeading: "核心研究与工程技能",
+        aboutP1: "三星电子 SAIT（综合技术院）资深机器人研究工程师（工学博士），专注于柔性可扩展实验室与工业自动化、自驱动实验室 (SDL)、自主移动机器人导航 (OPPA, ICRA 2025)、自适应液体转移 (SPLiT, IROS 2026) 及双向运动规划 (JKROS 2026)。",
+        aboutP2: "发表 21 篇同行评审论文，申请及授权 14 项美韩专利，将 KFDA 认证 SUBAR 外骨骼部署至 6 家医院，并获 Google Gemini 3 首尔黑客松 2026 第一名。",
+        skillsMatrixHeading: "核心研究与工程关键词",
         whatIDoHeading: "核心研究方向",
-        srv1Title: "多智能体 TAMP 与具身物理 AI",
-        srv1Desc: "在 Isaac Sim 6.0 中解耦 Gemini 4 Carbon 全局规划与 ROS 2 / MoveIt 2 底层执行，事前拦截 610/610 次运动学故障，并将三臂 VLA API 成本降低 76.6%（$0.01972）。",
-        srv2Title: "空间智能与自主移动导航",
-        srv2Desc: "凭 GeminiSpace 室内 2D/3D 语义建图获 Google Gemini 3 首尔黑客松第一名（1,500+ 申请者），并发表 OPPA 在线规划器参数自适应（IEEE ICRA 2025）与 SPLiT 液体转移运动生成（IEEE/RSJ IROS 2026）。",
-        srv3Title: "自主实验室与工业机器人 (SAIT)",
-        srv3Desc: "在三星电子 SAIT 设计双向运动规划采样策略（JKROS 2026）与自主材料合成机器人工作站，拥有包括授权专利 US 12,411,092 B2 在内的 10 项美国专利。",
-        srv4Title: "康复外骨骼机器人与物理人机交互",
-        srv4Desc: "为部署于 6 家医院的 KFDA 认证 SUBAR 下肢外骨骼研发自适应阻抗控制器与临床 AI 治疗师（IEEE TNSRE 2019, 2020），获 4 项韩国授权专利。",
+        srv1Title: "柔性可扩展实验室自动化 (SAIT)",
+        srv1Desc: "自驱动实验室 (SDL) · 可重构多机器人工作站 · 粉末与液体处理 · 10 项美国专利 (US 12,411,092 B2)",
+        srv2Title: "自适应移动导航与运动规划",
+        srv2Desc: "OPPA 在线参数自适应 (IEEE ICRA 2025) · SPLiT 液体转移 (IEEE/RSJ IROS 2026) · 双向采样规划 (JKROS 2026)",
+        srv3Title: "多机器人 TAMP 与空间智能",
+        srv3Desc: "3D 符号接地 · 下发前安全门控 (610/610) · 60 FPS WebGL 数字孪生 · Gemini 3 黑客松第一名",
+        srv4Title: "康复外骨骼机器人与物理 HRI",
+        srv4Desc: "KFDA 认证 SUBAR 外骨骼 · 6 家医院临床部署 · 临床 AI 治疗师 (IEEE TNSRE 2019, 2020) · 4 项韩国授权专利",
         resumeHeading: "研发履历与教育背景",
         expHeading: "专业研究经历",
         eduHeading: "教育背景",
         leadershipHeading: "学术领导力与审稿服务",
-        certHeading: "NVIDIA 深度学习学院 (DLI) 认证",
+        certHeading: "NVIDIA DLI 认证",
         proficiencyHeading: "核心技术专长",
         portfolioHeading: "机器人与空间智能作品集",
         pubsHeading: "学术论文 (21) 与专利 (14)"
@@ -1270,25 +1286,25 @@ import ThemeHead from '../../components/ThemeHead.astro';
       es: {
         headerBrand: "Curriculum Vitae",
         navVcard: "CV", navTutorials: "Tutoriales", navBlog: "Blog", navArchive: "Archivo", navPortfolio: "Portal Principal",
-        tabAbout: "Perfil", tabResume: "Currículum", tabPortfolio: "Portafolio Robótico", tabPubs: "Publicaciones e IP",
+        tabAbout: "Perfil", tabResume: "Currículum", tabPortfolio: "Portafolio", tabPubs: "Publicaciones e IP",
         aboutHeading: "Minsu (Max) Chang, Ph.D.",
-        aboutP1: "Soy Staff Robotics Research Engineer (Ph.D.) en Samsung Electronics, SAIT, donde diseño sistemas multiagente de Planificación de Tareas y Movimiento (TAMP), Inteligencia Espacial y robótica autónoma de laboratorio. Mi investigación combina Gemini 4 Carbon y Gemini Robotics-ER 2 con escudos cinemáticos deterministas en NVIDIA Isaac Sim 6.0 y ROS 2 Jazzy, interceptando 610/610 fallos de hardware antes de la actuación y reduciendo el costo de API VLA en tres brazos un 76.6% ($0.01972 por ensayo).",
-        aboutP2: "En 2026 obtuve el 1er Lugar entre más de 1,500 postulantes y 111 finalistas en el Google Gemini 3 Seoul Hackathon con GeminiSpace. En diez años en robótica he publicado 21 artículos arbitrados (IEEE ICRA, IEEE/RSJ IROS, IEEE TNSRE, BioRob, ICORR, JKROS), registrado o presentado 14 patentes (10 en EE.UU. y 4 en Corea) y desplegado el exoesqueleto certificado por KFDA SUBAR en 6 hospitales clínicos de Corea.",
-        skillsMatrixHeading: "Habilidades Clave de Investigación",
+        aboutP1: "Staff Robotics Research Engineer (Ph.D.) en Samsung Electronics, SAIT, especializado en automatización flexible y escalable de laboratorio e industria, Laboratorios Autónomos (SDLs), navegación móvil adaptativa (OPPA, ICRA 2025), transferencia de líquidos (SPLiT, IROS 2026) y planificación de movimiento bidireccional (JKROS 2026).",
+        aboutP2: "Autor de 21 artículos arbitrados y 14 patentes en EE.UU. y Corea, desplegó el exoesqueleto certificado por KFDA SUBAR en 6 hospitales y obtuvo el 1er Lugar en Google Gemini 3 Seoul Hackathon 2026.",
+        skillsMatrixHeading: "Palabras Clave de Ingeniería",
         whatIDoHeading: "Áreas de Investigación",
-        srv1Title: "TAMP Multiagente e IA Física",
-        srv1Desc: "Desacopla la planificación estratégica con Gemini 4 Carbon de la ejecución en ROS 2 y MoveIt 2 en Isaac Sim 6.0, bloqueando 610/610 fallos cinemáticos previos al despacho y reduciendo el costo API VLA un 76.6% ($0.01972).",
-        srv2Title: "Inteligencia Espacial y Navegación Móvil",
-        srv2Desc: "Ganador del 1er Lugar entre más de 1,500 postulantes en Google Gemini 3 Seoul Hackathon 2026 con GeminiSpace 2D/3D, autor de OPPA (IEEE ICRA 2025) y coautor de SPLiT (IEEE/RSJ IROS 2026).",
-        srv3Title: "Laboratorios Autónomos y Robótica Industrial (SAIT)",
-        srv3Desc: "Diseña planificadores de movimiento bidireccional (JKROS 2026) y celdas autónomas de síntesis de materiales en Samsung Electronics SAIT, respaldado por 10 patentes en EE.UU. incluida US 12,411,092 B2.",
+        srv1Title: "Automatización Flexible y Escalable (SAIT)",
+        srv1Desc: "Laboratorios Autónomos (SDLs) · Celdas Multirrobot Reconfigurables · Polvos y Líquidos · 10 Patentes EE.UU. (US 12,411,092 B2)",
+        srv2Title: "Navegación Móvil y Planificación de Movimiento",
+        srv2Desc: "Adaptación Online OPPA (IEEE ICRA 2025) · Transferencia de Líquidos SPLiT (IEEE/RSJ IROS 2026) · Muestreo Bidireccional (JKROS 2026)",
+        srv3Title: "TAMP Multirrobot e Inteligencia Espacial",
+        srv3Desc: "Anclaje Simbólico 3D · Compuerta Pre-Despacho (610/610) · Gemelo Digital WebGL 60 FPS · 1er Lugar Hackathon Gemini 3",
         srv4Title: "Exoesqueletos de Rehabilitación y HRI Física",
-        srv4Desc: "Desarrolló controladores de impedancia adaptativa y el AI Therapist clínico (IEEE TNSRE 2019, 2020) para el exoesqueleto certificado por KFDA SUBAR en 6 hospitales, con 4 patentes registradas en Corea.",
+        srv4Desc: "Exoesqueleto KFDA SUBAR · 6 Hospitales Clínicos · AI Therapist (IEEE TNSRE 2019, 2020) · 4 Patentes Registradas en Corea",
         resumeHeading: "Curriculum Vitae",
         expHeading: "Experiencia Profesional en Investigación",
         eduHeading: "Educación",
         leadershipHeading: "Liderazgo Académico y Revisión por Pares",
-        certHeading: "Certificaciones NVIDIA Deep Learning Institute (DLI)",
+        certHeading: "Certificaciones NVIDIA DLI",
         proficiencyHeading: "Competencias Técnicas",
         portfolioHeading: "Portafolio de Robótica e IA Espacial",
         pubsHeading: "Publicaciones (21) y Patentes (14)"
