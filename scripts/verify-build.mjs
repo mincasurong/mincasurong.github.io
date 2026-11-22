@@ -272,6 +272,21 @@ const BLOG_CHROME_DOM_KEYS = new Set([
 ]);
 
 const blogHubHtml = htmlContentByRel.get('blog/index.html') || '';
+let parsedHubI18n = null;
+if (blogHubHtml) {
+  const hubJsonMatch = blogHubHtml.match(
+    /window\.__M9G_HUB_I18N\s*=\s*(\{[\s\S]*?\});\s*<\/script>/
+  );
+  if (!hubJsonMatch) {
+    fail('dist/blog/index.html: missing window.__M9G_HUB_I18N JSON payload');
+  } else {
+    try {
+      parsedHubI18n = JSON.parse(hubJsonMatch[1]);
+    } catch (err) {
+      fail(`dist/blog/index.html: invalid window.__M9G_HUB_I18N JSON: ${err.message}`);
+    }
+  }
+}
 const blogJsonFiles = fs
   .readdirSync(path.resolve('src/content/blogs'))
   .filter((f) => f.endsWith('.json'))
@@ -325,20 +340,14 @@ for (const file of blogJsonFiles) {
     }
   }
 
-  if (blogHubHtml) {
+  if (parsedHubI18n) {
     const titleKey = `b${post.order}Title`;
     const descKey = `b${post.order}Desc`;
-    const enBlockMatch = blogHubHtml.match(/var\s+HUB_I18N\s*=\s*\{\s*en:\s*\{([\s\S]*?)\}\s*,\s*ko:/);
-    if (enBlockMatch) {
-      const enBlock = enBlockMatch[1];
-      const titleMatch = enBlock.match(new RegExp(`\\b${titleKey}:\\s*"([^"]*)"`));
-      const descMatch = enBlock.match(new RegExp(`\\b${descKey}:\\s*"([^"]*)"`));
-      if (titleMatch && titleMatch[1] !== post.hubTitle) {
-        fail(`${relJson}: hubTitle ("${post.hubTitle}") !== HUB_I18N.en.${titleKey} ("${titleMatch[1]}")`);
-      }
-      if (descMatch && descMatch[1] !== post.hubDesc) {
-        fail(`${relJson}: hubDesc ("${post.hubDesc}") !== HUB_I18N.en.${descKey} ("${descMatch[1]}")`);
-      }
+    if (parsedHubI18n.en?.[titleKey] !== post.hubTitle) {
+      fail(`${relJson}: hubTitle ("${post.hubTitle}") !== HUB_I18N.en.${titleKey} ("${parsedHubI18n.en?.[titleKey]}")`);
+    }
+    if (parsedHubI18n.en?.[descKey] !== post.hubDesc) {
+      fail(`${relJson}: hubDesc ("${post.hubDesc}") !== HUB_I18N.en.${descKey} ("${parsedHubI18n.en?.[descKey]}")`);
     }
   }
 }

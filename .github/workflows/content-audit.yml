@@ -1,0 +1,53 @@
+name: Content & Multimodal Quality Audit (gemini-decision-1)
+
+on:
+  workflow_dispatch:
+    inputs:
+      scope:
+        description: 'Audit scope'
+        type: choice
+        required: false
+        default: 'all'
+        options:
+          - all
+          - i18n
+          - scope
+          - media
+          - videos
+      strict:
+        description: 'Fail workflow on WARN findings'
+        type: boolean
+        required: false
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Run gemini-decision-1 content audit
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          INPUT_SCOPE: ${{ inputs.scope }}
+          INPUT_STRICT: ${{ inputs.strict }}
+        run: |
+          if [ -z "${GEMINI_API_KEY}" ]; then
+            echo "GEMINI_API_KEY secret is not configured; skipping opt-in content audit."
+            exit 0
+          fi
+          STRICT_FLAG=""
+          if [ "${INPUT_STRICT}" = "true" ]; then
+            STRICT_FLAG="--strict"
+          fi
+          npm run audit:content -- --scope "${INPUT_SCOPE}" ${STRICT_FLAG}
