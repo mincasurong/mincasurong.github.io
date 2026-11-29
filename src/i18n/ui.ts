@@ -153,11 +153,11 @@ const enPortalUi = {
     'Multi-robot Vision-Language-Action (VLA) manipulation, React Flow execution graphs, and hardware-in-the-loop benchmarks in NVIDIA Isaac Sim 6.0 and ROS 2 Jazzy.',
   demoVideosSub: 'Demo Videos',
   recentBlogHeader: 'Latest Technical Research Report',
-  viewAllBlogs: 'All 6 Reports',
+  viewAllBlogs: 'All 7 Reports',
   latestBlogTitle:
-    'Building a Browser-Native 3D Multi-Robot & Smart Factory Lite-Sim (tamp.mincasurong.com)',
+    'Genie Robotics Research Studio: Real-Time Genie 4 World-Model Simulation for VLA Prototyping',
   latestBlogDesc:
-    '134 KB binary STL mesh pack, <25 ms 7-DoF DLS IK, 128 Hz swept-capsule collision gate, and a 6-cell (18 FR3 + 4 AMR) smart factory reaching 720.0/h throughput at tamp.mincasurong.com.',
+    'Zero-rigging browser simulation with models/genie-4 (720p 24 fps WebRTC + 48 kHz Foley), 3-stage Scene Composer & Gemini 4 Hydrogen Prompt Co-Pilot, and 1-click VLA Episode JSON export on Cloud Run.',
   vlaBenchDescHtml:
     'Side-by-side 3-arm, 9-block tower benchmark in <span class="text-[#d4af37] font-medium">Isaac Sim 6.0</span>: software-pipelined 10-turn scheduling with <span class="text-[#d4af37] font-medium">Gemini 4 Carbon + Flash-Lite</span> cuts API cost to <span class="text-white">$0.01972 (-76.6%)</span> with 0 RGB tokens.',
   sprintDescHtml:
@@ -251,11 +251,11 @@ const koPortalUi = {
     'NVIDIA Isaac Sim 6.0 및 ROS 2 Jazzy 환경에서의 다중 로봇 VLA 조작, React Flow 실행 그래프 및 하드웨어-인-더-루프 벤치마크.',
   demoVideosSub: '기술 데모 영상',
   recentBlogHeader: '최신 기술 리서치 리포트',
-  viewAllBlogs: '전체 리포트 (6)',
+  viewAllBlogs: '전체 리포트 (7)',
   latestBlogTitle:
-    '브라우저 네이티브 3D 다중 로봇 & 스마트 팩토리 Lite-Sim (tamp.mincasurong.com)',
+    'Genie Robotics Research Studio: 실시간 Genie 4 월드 모델 시뮬레이션 및 VLA 에피소드 프로토타이핑',
   latestBlogDesc:
-    '134 KB 바이너리 STL 메쉬 팩, <25 ms 7자유도 DLS 역기구학, 128 Hz 스웹 캡슐 충돌 게이트 및 720.0/h 처리량의 6셀(18 FR3 + 4 AMR) 스마트 팩토리 구현기 (tamp.mincasurong.com).',
+    'models/genie-4(720p 24 fps WebRTC + 48 kHz 폴리 오디오), 3단계 씬 컴포저와 Gemini 4 Hydrogen 프롬프트 코파일럿, Cloud Run 기반 원클릭 VLA Episode JSON 내보내기 구현기.',
   vlaBenchDescHtml:
     '<span class="text-[#d4af37] font-medium">Isaac Sim 6.0</span> 3대 FR3 9블록 타워 벤치마크: 10턴 파이프라인 스케줄링과 <span class="text-[#d4af37] font-medium">Gemini 4 Carbon + Flash-Lite</span> 결합으로 0 RGB 토큰 상태에서 API 비용을 <span class="text-white">$0.01972(-76.6%)</span>로 절감.',
   sprintDescHtml:
@@ -346,11 +346,11 @@ const jaPortalUi = {
     'NVIDIA Isaac Sim 6.0およびROS 2 JazzyにおけるマルチロボットVLAマニピュレーション、React Flow実行グラフ、ハードウェア・イン・ザ・ループ検証。',
   demoVideosSub: '技術デモ動画',
   recentBlogHeader: '最新技術リサーチレポート',
-  viewAllBlogs: '全6レポート',
+  viewAllBlogs: '全7レポート',
   latestBlogTitle:
-    'ブラウザネイティブ 3D マルチロボット＆スマート工場 Lite-Sim (tamp.mincasurong.com)',
+    'Genie Robotics Research Studio：リアルタイム Genie 4 ワールドモデル・シミュレーションと VLA エピソード試作',
   latestBlogDesc:
-    '134 KBバイナリSTLメッシュ、<25 msの7自由度DLS逆運動学、128 Hzスイープカプセル衝突ゲート、スループット720.0/hの6セル(18 FR3 + 4 AMR)スマート工場実装解説 (tamp.mincasurong.com)。',
+    'models/genie-4（720p 24 fps WebRTC + 48 kHz フォーリー音声）、3段階シーンコンポーザーと Gemini 4 Hydrogen プロンプト補助、Cloud Run 上のワンクリック VLA Episode JSON 出力の設計。',
   vlaBenchDescHtml:
     '<span class="text-[#d4af37] font-medium">Isaac Sim 6.0</span>でのFR3×3台・9ブロック組立検証: 10ターンパイプライン計画と<span class="text-[#d4af37] font-medium">Gemini 4 Carbon + Flash-Lite</span>により、0 RGBトークンでAPIコストを<span class="text-white">$0.01972 (-76.6%)</span>へ削減。',
   sprintDescHtml:
@@ -441,10 +441,11 @@ const zhPortalUi = {
     '基于 NVIDIA Isaac Sim 6.0 与 ROS 2 Jazzy 的多机械臂 VLA 协同操控、React Flow 执行图与硬件在环基准测试。',
   demoVideosSub: '系统演示视频',
   recentBlogHeader: '最新技术研究报告',
-  viewAllBlogs: '全部 6 篇报告',
-  latestBlogTitle: '构建浏览器原生 3D 多机器人与智能工厂 Lite-Sim (tamp.mincasurong.com)',
+  viewAllBlogs: '全部 7 篇报告',
+  latestBlogTitle:
+    'Genie Robotics Research Studio：面向 VLA 快速原型的实时 Genie 4 世界模型仿真工作室',
   latestBlogDesc:
-    '详解 134 KB 二进制 STL 网格包、<25 ms 的 7-DoF DLS 逆运动学、128 Hz 扫掠胶囊碰撞门控与 720.0/h 吞吐量的 6 单元 (18 FR3 + 4 AMR) 智能工厂实现 (tamp.mincasurong.com)。',
+    '基于 models/genie-4（720p 24 fps WebRTC + 48 kHz 拟音）、三阶段场景合成器与 Gemini 4 Hydrogen 提示词副驾驶，以及部署在 Cloud Run 上的一键 VLA Episode JSON 导出。',
   vlaBenchDescHtml:
     '<span class="text-[#d4af37] font-medium">Isaac Sim 6.0</span> 三台 FR3 九积木塔基准评测：<span class="text-[#d4af37] font-medium">Gemini 4 Carbon + Flash-Lite</span> 配合 10 轮流水线调度，以 0 RGB Token 将 API 成本降至 <span class="text-white">$0.01972 (-76.6%)</span>。',
   sprintDescHtml:
@@ -535,11 +536,11 @@ const esPortalUi = {
     'Manipulación multirrobot VLA, grafos de ejecución en React Flow y benchmarks con hardware en el lazo en NVIDIA Isaac Sim 6.0 y ROS 2 Jazzy.',
   demoVideosSub: 'Videos de Demostración',
   recentBlogHeader: 'Informe Técnico Más Reciente',
-  viewAllBlogs: '6 Informes',
+  viewAllBlogs: '7 Informes',
   latestBlogTitle:
-    'Construyendo un Lite-Sim 3D Multirrobot y de Fábrica Inteligente (tamp.mincasurong.com)',
+    'Genie Robotics Research Studio: Simulación en Tiempo Real con el Modelo de Mundo Genie 4 para Prototipado VLA',
   latestBlogDesc:
-    'Paquete binario STL de 134 KB, cinemática inversa DLS de 7 GDL en <25 ms, compuerta de colisión por cápsulas barridas a 128 Hz y fábrica de 6 celdas (18 FR3 + 4 AMR) a 720.0/h en tamp.mincasurong.com.',
+    'Simulación sin rigging en navegador con models/genie-4 (WebRTC 720p 24 fps + Foley 48 kHz), compositor de 3 etapas con Gemini 4 Hydrogen y exportación VLA Episode JSON en Cloud Run.',
   vlaBenchDescHtml:
     'Benchmark de torre de 9 bloques con 3 brazos en <span class="text-[#d4af37] font-medium">Isaac Sim 6.0</span>: planificación segmentada en 10 turnos con <span class="text-[#d4af37] font-medium">Gemini 4 Carbon + Flash-Lite</span> reduce el costo API a <span class="text-white">$0.01972 (-76.6%)</span> con 0 tokens RGB.',
   sprintDescHtml:

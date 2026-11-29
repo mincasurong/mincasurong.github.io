@@ -210,11 +210,16 @@ def verify_outputs() -> None:
     svg_files = sorted(DST_DIR.rglob("*.svg"))
     mp4_files = sorted((DST_DIR / "videos").glob("*.mp4"))
 
-    assert len(png_files) == 13, f"Expected 13 PNG files, found {len(png_files)}"
-    assert len(jpg_files) == 7, f"Expected 7 JPG files, found {len(jpg_files)}"
-    assert len(webp_files) == 20, f"Expected 20 WEBP files, found {len(webp_files)}"
-    assert len(svg_files) == 3, f"Expected 3 SVG files, found {len(svg_files)}"
-    assert len(mp4_files) == 5, f"Expected 5 MP4 files, found {len(mp4_files)}"
+    expected_pngs = len([p for p in SRC_DIR.rglob("*.png") if p.relative_to(SRC_DIR) not in SKIP_REL_PATHS])
+    expected_jpgs = len([p for p in SRC_DIR.rglob("*.jpg") if p.relative_to(SRC_DIR) not in SKIP_REL_PATHS])
+    expected_svgs = len([p for p in SRC_DIR.rglob("*.svg") if p.relative_to(SRC_DIR) not in SKIP_REL_PATHS])
+    expected_mp4s = len([p for p in (SRC_DIR / "videos").glob("*.mp4") if p.relative_to(SRC_DIR) not in SKIP_REL_PATHS])
+
+    assert len(png_files) == expected_pngs, f"Expected {expected_pngs} PNG files, found {len(png_files)}"
+    assert len(jpg_files) == expected_jpgs, f"Expected {expected_jpgs} JPG files, found {len(jpg_files)}"
+    assert len(webp_files) == expected_pngs + expected_jpgs, f"Expected {expected_pngs + expected_jpgs} WEBP files, found {len(webp_files)}"
+    assert len(svg_files) == expected_svgs, f"Expected {expected_svgs} SVG files, found {len(svg_files)}"
+    assert len(mp4_files) == expected_mp4s, f"Expected {expected_mp4s} MP4 files, found {len(mp4_files)}"
 
     for p in png_files:
         header = p.read_bytes()[:8]

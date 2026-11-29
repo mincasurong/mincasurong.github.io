@@ -29,7 +29,7 @@ export const GET: APIRoute = async () => {
       loc: blog.data.canonicalUrl,
       lastmod: blog.data.updatedIso,
       changefreq: 'monthly' as const,
-      priority: blog.data.order === 6 ? '0.95' : '0.9',
+      priority: blog.data.order === blogs[0]?.data.order ? '0.95' : '0.9',
     })),
     {
       loc: 'https://mincasurong.github.io/tutorials/',

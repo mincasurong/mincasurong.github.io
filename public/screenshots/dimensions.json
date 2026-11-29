@@ -59,6 +59,16 @@
     "height": 768,
     "webp": "/screenshots/blog6-fastsim-thumb-nanobanana.webp"
   },
+  "/screenshots/blog7-genie-robotics-thumb-nanobanana.png": {
+    "width": 1376,
+    "height": 768,
+    "webp": "/screenshots/blog7-genie-robotics-thumb-nanobanana.webp"
+  },
+  "/screenshots/blog7-genie-robotics-thumb-nanobanana.webp": {
+    "width": 1376,
+    "height": 768,
+    "webp": "/screenshots/blog7-genie-robotics-thumb-nanobanana.webp"
+  },
   "/screenshots/fastsim-architecture-nanobanana.png": {
     "width": 1376,
     "height": 768,
@@ -68,6 +78,16 @@
     "width": 1376,
     "height": 768,
     "webp": "/screenshots/fastsim-architecture-nanobanana.webp"
+  },
+  "/screenshots/genie-robotics-architecture-nanobanana.png": {
+    "width": 1376,
+    "height": 768,
+    "webp": "/screenshots/genie-robotics-architecture-nanobanana.webp"
+  },
+  "/screenshots/genie-robotics-architecture-nanobanana.webp": {
+    "width": 1376,
+    "height": 768,
+    "webp": "/screenshots/genie-robotics-architecture-nanobanana.webp"
   },
   "/screenshots/jplt.png": {
     "width": 2560,

@@ -5,8 +5,16 @@
     <link>https://mincasurong.github.io/</link>
     <description>Research and systems engineering feed of Minsu Chang, Ph.D. (장민수, mincasurong, M9G): 1st Place at Google Gemini 3 Seoul Hackathon 2026, multi-robot VLA benchmarks in NVIDIA Isaac Sim 6.0 &amp; ROS 2 ($0.01972, -76.6%, 610/610), browser 3D WebGL Fast-Sim (&lt;25 ms IK, 720.0/h), 12 ROS/MoveIt/Jetson Nano tutorials, 21 peer-reviewed papers, and 14+ US/KR patents.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 09 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://mincasurong.github.io/rss.xml" rel="self" type="application/rss+xml" />
+
+    <item>
+      <title>Genie Robotics Research Studio: Real-Time Genie 4 World-Model Simulation for Rapid VLA Episode Prototyping</title>
+      <link>https://mincasurong.github.io/blog/genie-robotics/</link>
+      <guid>https://mincasurong.github.io/blog/genie-robotics/</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>M9G-TR-2026-07 by Minsu Chang, Ph.D.: Engineering the Genie Robotics Research Studio on Cloud Run with Google Genie 4 (models/genie-4) 720p 24 fps WebRTC world-model streaming, 48 kHz contact Foley, Gemini 4 Hydrogen Prompt Co-Pilot, and genie-robotics-episode/v1 VLA data export.</description>
+    </item>
 
     <item>
       <title>Engineering tamp.mincasurong.com: Browser-Native 3D Multi-Robot TAMP and a 6-Cell Smart Factory in 60 FPS WebGL</title>

@@ -65,6 +65,7 @@ const contentRoutes = [
   'blog/sdl-survey/index.html',
   'blog/lazy-dash/index.html',
   'blog/tamp-fast-sim/index.html',
+  'blog/genie-robotics/index.html',
 ];
 
 const expectedFiles = [
