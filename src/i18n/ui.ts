@@ -157,7 +157,7 @@ const enPortalUi = {
   latestBlogTitle:
     'Genie Robotics Research Studio: Real-Time Genie 4 World-Model Simulation for VLA Prototyping',
   latestBlogDesc:
-    'Zero-rigging browser simulation with models/genie-4 (720p 24 fps WebRTC + 48 kHz Foley), 3-stage Scene Composer & Gemini 4 Hydrogen Prompt Co-Pilot, and 1-click VLA Episode JSON export on Cloud Run.',
+    'Zero-rigging browser simulation with models/genie-4 (720p 24 fps WebRTC + 48 kHz Foley), 3-stage Scene Composer & Gemini 4 Hydrogen Prompt Co-Pilot, schematic walkthrough, and 3-embodiment scenario videos.',
   vlaBenchDescHtml:
     'Side-by-side 3-arm, 9-block tower benchmark in <span class="text-[#d4af37] font-medium">Isaac Sim 6.0</span>: software-pipelined 10-turn scheduling with <span class="text-[#d4af37] font-medium">Gemini 4 Carbon + Flash-Lite</span> cuts API cost to <span class="text-white">$0.01972 (-76.6%)</span> with 0 RGB tokens.',
   sprintDescHtml:
@@ -255,7 +255,7 @@ const koPortalUi = {
   latestBlogTitle:
     'Genie Robotics Research Studio: 실시간 Genie 4 월드 모델 시뮬레이션 및 VLA 에피소드 프로토타이핑',
   latestBlogDesc:
-    'models/genie-4(720p 24 fps WebRTC + 48 kHz 폴리 오디오), 3단계 씬 컴포저와 Gemini 4 Hydrogen 프롬프트 코파일럿, Cloud Run 기반 원클릭 VLA Episode JSON 내보내기 구현기.',
+    'models/genie-4(720p 24 fps WebRTC + 48 kHz 폴리 오디오), 3단계 씬 컴포저와 Gemini 4 Hydrogen 프롬프트 코파일럿, 스키매틱 아키텍처 및 3종 로봇 시나리오 실증 영상 수록.',
   vlaBenchDescHtml:
     '<span class="text-[#d4af37] font-medium">Isaac Sim 6.0</span> 3대 FR3 9블록 타워 벤치마크: 10턴 파이프라인 스케줄링과 <span class="text-[#d4af37] font-medium">Gemini 4 Carbon + Flash-Lite</span> 결합으로 0 RGB 토큰 상태에서 API 비용을 <span class="text-white">$0.01972(-76.6%)</span>로 절감.',
   sprintDescHtml:
@@ -350,7 +350,7 @@ const jaPortalUi = {
   latestBlogTitle:
     'Genie Robotics Research Studio：リアルタイム Genie 4 ワールドモデル・シミュレーションと VLA エピソード試作',
   latestBlogDesc:
-    'models/genie-4（720p 24 fps WebRTC + 48 kHz フォーリー音声）、3段階シーンコンポーザーと Gemini 4 Hydrogen プロンプト補助、Cloud Run 上のワンクリック VLA Episode JSON 出力の設計。',
+    'models/genie-4（720p 24 fps WebRTC + 48 kHz フォーリー音声）、3段階シーンコンポーザーと Gemini 4 Hydrogen プロンプト補助、スキーマ解説動画および3種ロボット実演シナリオ動画を収録。',
   vlaBenchDescHtml:
     '<span class="text-[#d4af37] font-medium">Isaac Sim 6.0</span>でのFR3×3台・9ブロック組立検証: 10ターンパイプライン計画と<span class="text-[#d4af37] font-medium">Gemini 4 Carbon + Flash-Lite</span>により、0 RGBトークンでAPIコストを<span class="text-white">$0.01972 (-76.6%)</span>へ削減。',
   sprintDescHtml:
@@ -445,7 +445,7 @@ const zhPortalUi = {
   latestBlogTitle:
     'Genie Robotics Research Studio：面向 VLA 快速原型的实时 Genie 4 世界模型仿真工作室',
   latestBlogDesc:
-    '基于 models/genie-4（720p 24 fps WebRTC + 48 kHz 拟音）、三阶段场景合成器与 Gemini 4 Hydrogen 提示词副驾驶，以及部署在 Cloud Run 上的一键 VLA Episode JSON 导出。',
+    '基于 models/genie-4（720p 24 fps WebRTC + 48 kHz 拟音）、三阶段场景合成器与 Gemini 4 Hydrogen 提示词副驾驶，含架构示意图视频与 3 种机器人形态实测场景视频。',
   vlaBenchDescHtml:
     '<span class="text-[#d4af37] font-medium">Isaac Sim 6.0</span> 三台 FR3 九积木塔基准评测：<span class="text-[#d4af37] font-medium">Gemini 4 Carbon + Flash-Lite</span> 配合 10 轮流水线调度，以 0 RGB Token 将 API 成本降至 <span class="text-white">$0.01972 (-76.6%)</span>。',
   sprintDescHtml:
@@ -540,7 +540,7 @@ const esPortalUi = {
   latestBlogTitle:
     'Genie Robotics Research Studio: Simulación en Tiempo Real con el Modelo de Mundo Genie 4 para Prototipado VLA',
   latestBlogDesc:
-    'Simulación sin rigging en navegador con models/genie-4 (WebRTC 720p 24 fps + Foley 48 kHz), compositor de 3 etapas con Gemini 4 Hydrogen y exportación VLA Episode JSON en Cloud Run.',
+    'Simulación sin rigging en navegador con models/genie-4 (WebRTC 720p 24 fps + Foley 48 kHz), compositor de 3 etapas con Gemini 4 Hydrogen, video esquemático y video de 3 escenarios robóticos.',
   vlaBenchDescHtml:
     'Benchmark de torre de 9 bloques con 3 brazos en <span class="text-[#d4af37] font-medium">Isaac Sim 6.0</span>: planificación segmentada en 10 turnos con <span class="text-[#d4af37] font-medium">Gemini 4 Carbon + Flash-Lite</span> reduce el costo API a <span class="text-white">$0.01972 (-76.6%)</span> con 0 tokens RGB.',
   sprintDescHtml:
