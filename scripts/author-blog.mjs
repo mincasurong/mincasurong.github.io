@@ -10,10 +10,10 @@ import {
 
 const TARGET_LOCALES = ['ko', 'ja', 'zh', 'es'];
 const LOCALE_NAMES = {
-  ko: 'Korean (natural engineering Korean, preserving technical acronyms and exact numbers)',
-  ja: 'Japanese (natural engineering Japanese, preserving technical acronyms and exact numbers)',
-  zh: 'Simplified Chinese (natural engineering Chinese, preserving technical acronyms and exact numbers)',
-  es: 'Spanish (natural engineering Spanish, preserving technical acronyms and exact numbers)',
+  ko: 'Korean (warm, clear robotics-mentor tone like planner-edu using natural ~합니다 / ~해 봅니다 phrasing, expanding key acronyms on first mention while preserving exact numbers and identifiers)',
+  ja: 'Japanese (warm, clear robotics-mentor Japanese using natural です/ます technical prose while preserving exact numbers and identifiers)',
+  zh: 'Simplified Chinese (clear, reader-friendly robotics engineering prose explaining intuition before formulas while preserving exact numbers and identifiers)',
+  es: 'Spanish (clear, mentor-like robotics engineering prose explaining intuition before formulas while preserving exact numbers and identifiers)',
 };
 
 function parseArgs(argv) {
@@ -81,12 +81,12 @@ function extractBodyI18nMap(bodyHtml) {
 
 async function translateLocaleWithGate({ apiKey, loc, enPayload, reportId, usageLog }) {
   const systemInstruction = [
-    `You are a senior robotics and systems engineering technical translator translating into ${LOCALE_NAMES[loc]}.`,
+    `You are a senior robotics researcher and warm technical mentor (planner-edu editorial voice) translating an open-scroll engineering monograph into ${LOCALE_NAMES[loc]}.`,
     'Rules:',
     '1. Return ONLY a valid JSON object with the exact same keys as the input JSON.',
     '2. Preserve EVERY number, dollar cost, percentage, unit, frequency, report ID, model name, file name, and patent/paper citation verbatim.',
-    '3. Never use em-dashes or marketing/clickbait filler.',
-    '4. Use direct, plain declarative engineering prose.',
+    '3. Keep explanations approachable and concrete: explain why a mechanism matters in plain language, keep analogy callouts warm and intuitive, and avoid stiff robotic literalisms.',
+    '4. Never use em-dashes or marketing/clickbait filler (no "landmark", "cutting-edge", "seamlessly", "delve", "leverage").',
   ].join('\n');
 
   const runTranslate = async (extraFeedback = '') => {
@@ -299,9 +299,9 @@ async function main() {
       },
     },
     systemInstruction: [
-      'You are an engineering blog metadata extractor for M9G (Minsu Chang, Ph.D.).',
+      'You are an engineering blog metadata extractor for M9G (Minsu Chang, Ph.D.), following the planner-edu open-scroll monograph voice.',
       'Return strict JSON matching the schema with 4 bylineCells.',
-      'Rules: plain declarative engineering prose, concrete numbers from draft, zero em-dashes, zero marketing hype.',
+      'Rules: warm, concrete mentor voice explaining why each mechanism matters before listing metrics; expand key acronyms on first mention; zero em-dashes; zero marketing hype.',
     ].join('\n'),
     contents: [
       {
