@@ -270,6 +270,7 @@ const BLOG_CHROME_DOM_KEYS = new Set([
   'switcherIndexTitle',
   'goTopLabel',
   'footerBlogIndex',
+  'footerGeminiNote',
 ]);
 
 const blogHubHtml = htmlContentByRel.get('blog/index.html') || '';

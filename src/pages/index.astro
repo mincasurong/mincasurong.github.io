@@ -953,6 +953,26 @@ const jsonLd = {
         margin: 0;
       }
 
+      .footer-gemini-note {
+        max-width: 1120px;
+        margin: 16px auto 0;
+        padding: 12px 24px 0;
+        border-top: 1px solid var(--m9g-border-subtle);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 7px;
+        font-size: 12px;
+        line-height: 1.55;
+        color: var(--m9g-text-muted);
+        text-align: center;
+      }
+
+      .footer-gemini-note svg {
+        color: var(--m9g-accent);
+        flex-shrink: 0;
+      }
+
       .why-m9g-btn {
         font-size: 10.5px;
         color: var(--m9g-accent);
@@ -1895,6 +1915,12 @@ const jsonLd = {
               <span aria-hidden="true">↗</span>
             </a>
           </div>
+        </div>
+        <div class="footer-gemini-note">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true">
+            <path d="M12 2L14.8 9.2L22 12L14.8 14.8L12 22L9.2 14.8L2 12L9.2 9.2L12 2Z" />
+          </svg>
+          <span data-i18n="footerGeminiNote">{en.footerGeminiNote}</span>
         </div>
       </footer>
     </div>

@@ -22,6 +22,8 @@ const enCommonUi = {
   toggleThemeTitle: 'Toggle Light / Dark Theme',
   selectLanguageLabel: 'Select Language',
   footerBuildInPublic: 'Build in Public',
+  footerGeminiNote:
+    'Every project, paper, and milestone here is my real journey; this portfolio site was structured and organized with Gemini.',
   footerTagline: 'From Machine to General Intelligence by Agent-enabled System Engineering',
   whyM9g: 'Why M9G?',
   formulaTitle: 'The M9G Numeronym',
@@ -44,6 +46,8 @@ const koCommonUi = {
   toggleThemeTitle: '라이트 / 다크 테마 전환',
   selectLanguageLabel: '언어 선택',
   footerBuildInPublic: 'Build in Public',
+  footerGeminiNote:
+    '이 사이트의 모든 연구·논문·프로젝트 여정은 저의 실제 기록이며, 포트폴리오 구조와 정리는 Gemini와 함께 구성했습니다.',
   footerTagline: '에이전트 기반 시스템 엔지니어링으로 기계에서 범용 인공지능까지',
   whyM9g: 'Why M9G?',
   formulaTitle: 'M9G 약어 표기',
@@ -63,6 +67,8 @@ const jaCommonUi = {
   toggleThemeTitle: 'ライト / ダークテーマ切替',
   selectLanguageLabel: '言語を選択',
   footerBuildInPublic: 'Build in Public',
+  footerGeminiNote:
+    'ここに記録された研究・論文・プロジェクトの歩みはすべて私の実体験であり、このポートフォリオサイトの構成と整理は Gemini によって行われました。',
   footerTagline: 'エージェント駆動システムエンジニアリングによる機械から汎用知能への展開',
   whyM9g: 'Why M9G?',
   formulaTitle: 'M9G の由来',
@@ -82,6 +88,8 @@ const zhCommonUi = {
   toggleThemeTitle: '切换浅色 / 深色主题',
   selectLanguageLabel: '选择语言',
   footerBuildInPublic: 'Build in Public',
+  footerGeminiNote:
+    '本站记录的每一段研究、论文与工程历程均是我的真实经历，网站结构与内容编排由 Gemini 协助整理完成。',
   footerTagline: '以智能体驱动的系统工程，连接物理机器与通用智能',
   whyM9g: '何为 M9G？',
   formulaTitle: 'M9G 缩写由来',
@@ -101,6 +109,8 @@ const esCommonUi = {
   toggleThemeTitle: 'Cambiar Tema Claro / Oscuro',
   selectLanguageLabel: 'Seleccionar Idioma',
   footerBuildInPublic: 'Build in Public',
+  footerGeminiNote:
+    'Cada proyecto, artículo e hito aquí es parte de mi trayectoria real; este sitio de portafolio fue estructurado y organizado con Gemini.',
   footerTagline: 'De la máquina a la inteligencia general mediante ingeniería de sistemas asistida por agentes',
   whyM9g: '¿Por qué M9G?',
   formulaTitle: 'El Numerónimo M9G',

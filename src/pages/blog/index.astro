@@ -85,6 +85,7 @@ const hubI18n: Record<'en' | 'ko' | 'ja' | 'zh' | 'es', Record<string, string>> 
     hubSub: 'Open-scroll robotics and systems engineering notes covering multi-robot Task and Motion Planning (TAMP), Vision-Language-Action (VLA) safety gates, browser WebGL simulators, and Genie 4 world models.',
     feedHeader: `Technical Reports (${totalCount})`,
     tabAll: `All (${totalCount})`, tabRobotics: `Physical AI & Robotics (${roboticsCount})`, tabAgents: `Coding Agents (${agentsCount})`,
+    footerGeminiNote: 'Every project, paper, and milestone here is my real journey; this portfolio site was structured and organized with Gemini.',
   },
   ko: {
     blogHeaderBrand: '블로그', navTutorials: '튜토리얼', navBlog: '블로그', navArchive: '아카이브', navPortfolio: '메인 포털',
@@ -92,6 +93,7 @@ const hubI18n: Record<'en' | 'ko' | 'ja' | 'zh' | 'es', Record<string, string>> 
     hubSub: '다중 로봇 작업·모션 계획(TAMP), 비전-언어-행동(VLA) 안전 게이트, 브라우저 WebGL 시뮬레이터, Genie 4 월드 모델까지 위에서 아래로 차근차근 읽는 오픈 스크롤 기술 리포트입니다.',
     feedHeader: `발행된 기술 리포트 (${totalCount}편)`,
     tabAll: `전체 (${totalCount})`, tabRobotics: `피지컬 AI & 로보틱스 (${roboticsCount})`, tabAgents: `코딩 에이전트 (${agentsCount})`,
+    footerGeminiNote: '이 사이트의 모든 연구·논문·프로젝트 여정은 저의 실제 기록이며, 포트폴리오 구조와 정리는 Gemini와 함께 구성했습니다.',
   },
   ja: {
     blogHeaderBrand: 'ブログ', navTutorials: 'チュートリアル', navBlog: 'ブログ', navArchive: 'アーカイブ', navPortfolio: 'メインポータル',
@@ -99,6 +101,7 @@ const hubI18n: Record<'en' | 'ko' | 'ja' | 'zh' | 'es', Record<string, string>> 
     hubSub: 'マルチロボット TAMP、VLA 安全ゲート、ブラウザ WebGL シミュレータ、Genie 4 ワールドモデルを段階的に解説するオープンスクロール技術レポート集です。',
     feedHeader: `公開技術レポート (${totalCount}本)`,
     tabAll: `すべて (${totalCount})`, tabRobotics: `フィジカルAI & ロボティクス (${roboticsCount})`, tabAgents: `コーディングエージェント (${agentsCount})`,
+    footerGeminiNote: 'ここに記録された研究・論文・プロジェクトの歩みはすべて私の実体験であり、このポートフォリオサイトの構成と整理は Gemini によって行われました。',
   },
   zh: {
     blogHeaderBrand: '技术博客', navTutorials: '工程教程', navBlog: '技术博客', navArchive: '研究档案', navPortfolio: '主门户',
@@ -106,6 +109,7 @@ const hubI18n: Record<'en' | 'ko' | 'ja' | 'zh' | 'es', Record<string, string>> 
     hubSub: '涵盖多机器人任务与运动规划 (TAMP)、VLA 安全门控、浏览器 WebGL 仿真器与 Genie 4 世界模型的连续阅读工程报告集。',
     feedHeader: `已发布技术报告 (${totalCount})`,
     tabAll: `全部 (${totalCount})`, tabRobotics: `物理 AI 与机器人 (${roboticsCount})`, tabAgents: `编码智能体 (${agentsCount})`,
+    footerGeminiNote: '本站记录的每一段研究、论文与工程历程均是我的真实经历，网站结构与内容编排由 Gemini 协助整理完成。',
   },
   es: {
     blogHeaderBrand: 'Blog', navTutorials: 'Tutoriales', navBlog: 'Blog', navArchive: 'Archivo', navPortfolio: 'Portal Principal',
@@ -113,6 +117,7 @@ const hubI18n: Record<'en' | 'ko' | 'ja' | 'zh' | 'es', Record<string, string>> 
     hubSub: 'Informes técnicos de lectura abierta sobre TAMP multirrobot, compuertas de seguridad VLA, simuladores WebGL en navegador y modelos de mundo Genie 4.',
     feedHeader: `Informes Técnicos Publicados (${totalCount})`,
     tabAll: `Todos (${totalCount})`, tabRobotics: `IA Física y Robótica (${roboticsCount})`, tabAgents: `Agentes de Código (${agentsCount})`,
+    footerGeminiNote: 'Cada proyecto, artículo e hito aquí es parte de mi trayectoria real; este sitio de portafolio fue estructurado y organizado con Gemini.',
   },
 };
 
@@ -572,6 +577,9 @@ const blogJsonLd = {
         <a href="https://github.com/mincasurong" target="_blank" rel="noopener">GitHub ↗</a>
       </div>
     </div>
+    <p style="max-width:1140px; margin:12px auto 0; padding-top:10px; border-top:1px solid var(--border); font-size:12px; color:var(--text-muted); text-align:center;" data-i18n="footerGeminiNote">
+      Every project, paper, and milestone here is my real journey; this portfolio site was structured and organized with Gemini.
+    </p>
   </footer>
 
   <script is:inline set:html={`window.__M9G_HUB_I18N = ${JSON.stringify(hubI18n).replace(/</g, '\\u003c')};`} />
